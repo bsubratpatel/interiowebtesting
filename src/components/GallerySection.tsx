@@ -259,7 +259,7 @@ export default function GallerySection({ initialData }: { initialData?: Record<s
       <section className="pt-24 max-w-[1600px] mx-auto px-6 lg:px-12">
         <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] mb-4 block">Showcase</span>
         <h2 className="text-5xl sm:text-7xl font-extrabold uppercase tracking-tighter text-foreground leading-[1] mb-8">
-          Curated Spaces
+          OUR PROJECTS
         </h2>
 
         {/* Category Tabs */}
