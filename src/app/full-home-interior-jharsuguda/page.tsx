@@ -2,13 +2,13 @@ import React from "react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, CheckCircle2, ArrowRight } from "lucide-react";
+import { Phone, ArrowRight } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Full Home Turnkey Interior Design in Jharsuguda | Interiocore",
+  title: "Full Home Interior Design in Jharsuguda | Interiocore",
   description:
-    "End-to-end turnkey full home interior design services in Jharsuguda. Modular kitchens, wardrobes, living room walls, false ceilings & 3D planning. Get a free project estimate.",
+    "Looking for interior design in Jharsuguda? Interiocore designs modular kitchens, wardrobes, living rooms, and complete home interiors. Book a free consultation.",
   alternates: {
     canonical: "https://interiocore.com/full-home-interior-jharsuguda",
   },
@@ -18,28 +18,21 @@ export default function FullHomeInteriorPage() {
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Full Home Interior Design Jharsuguda",
-    "serviceType": "Interior Design / Turnkey Home Remodeling",
-    "provider": {
+    name: "Full Home Interior Design in Jharsuguda",
+    serviceType: "Interior Design",
+    provider: {
       "@type": "LocalBusiness",
-      "name": "Interiocore",
-      "telephone": "+919776991699",
-      "url": "https://interiocore.com",
+      name: "Interiocore",
+      telephone: "+919776991699",
+      url: "https://interiocore.com",
     },
-    "areaServed": [
-      { "@type": "City", "name": "Jharsuguda" },
-      { "@type": "City", "name": "Brajarajnagar" },
-      { "@type": "City", "name": "Sambalpur" },
+    areaServed: [
+      { "@type": "City", name: "Jharsuguda" },
+      { "@type": "City", name: "Brajarajnagar" },
+      { "@type": "City", name: "Sambalpur" },
     ],
-    "description":
-      "Coordinated turnkey full home design themes from modular kitchens and bedroom wardrobes to living room panelling, false ceilings, and 30-45 day factory fabrication.",
-    "offers": {
-      "@type": "Offer",
-      "price": "800000",
-      "priceCurrency": "INR",
-      "priceValidUntil": "2027-12-31",
-      "availability": "https://schema.org/InStock",
-    },
+    description:
+      "Full home interior design in Jharsuguda. Design and execution for modular kitchens, wardrobes, living rooms, and bedrooms.",
   };
 
   return (
@@ -65,7 +58,7 @@ export default function FullHomeInteriorPage() {
           <div className="lg:col-span-7 relative h-[45dvh] sm:h-[65dvh] w-full overflow-hidden bg-zinc-100 border border-zinc-200">
             <Image
               src="/images/kitchen renders/kitchen (10).webp"
-              alt="Full Home Interior Design in Jharsuguda by Interiocore"
+              alt="Modern open modular kitchen and interior design in Jharsuguda"
               fill
               priority
               decoding="async"
@@ -78,7 +71,7 @@ export default function FullHomeInteriorPage() {
           <div className="lg:col-span-5 space-y-6">
             <div>
               <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] block mb-2">
-                Turnkey Luxury Execution
+                FULL HOME INTERIOR DESIGN IN JHARSUGUDA
               </span>
               <h1 className="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-foreground leading-[1.1]">
                 Full Home Interior Design in Jharsuguda
@@ -87,18 +80,40 @@ export default function FullHomeInteriorPage() {
 
             <div className="text-zinc-600 text-lg font-light leading-relaxed space-y-4">
               <p>
-                Coordinated design themes from ceiling designs to flooring selections, managed under strict factory standards for a unified home layout.
+                Design your entire home with Interiocore. From{" "}
+                <Link
+                  href="/modular-kitchen-design-jharsuguda"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors"
+                >
+                  modular kitchens
+                </Link>{" "}
+                and{" "}
+                <Link
+                  href="/wardrobe-design-jharsuguda"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors"
+                >
+                  wardrobes
+                </Link>{" "}
+                to{" "}
+                <Link
+                  href="/living-room-interior-design-jharsuguda"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors"
+                >
+                  living rooms
+                </Link>{" "}
+                and{" "}
+                <Link
+                  href="/bedroom-interior-design-jharsuguda"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors"
+                >
+                  bedrooms
+                </Link>
+                , we help you create a home that looks beautiful and works for your everyday life.
               </p>
 
-              {/* TODO: Human Review Needed */}
               <p className="bg-amber-50/50 p-4 border-l-2 border-amber-400 text-sm text-zinc-700">
-                {/* TODO: Human Review Needed */}
-                We manage complete 2BHK, 3BHK, 4BHK, and bungalow interior projects across Jharsuguda from initial architectural 3D plans to final key handover. Our single-window project management handles modular kitchens, master bedroom suites, foyer partitions, false ceilings, lighting design, and loose furniture coordination without vendor headaches.
+                We help design and complete your home interiors, from the first design to the final installation. Get help with layouts, materials, furniture, and lighting, all planned for your home.
               </p>
-            </div>
-
-            <div className="text-black/60 text-sm font-semibold pt-2">
-              Starting ₹8 lakh onwards
             </div>
 
             <div className="pt-2 flex flex-wrap gap-4">
@@ -109,62 +124,22 @@ export default function FullHomeInteriorPage() {
                 className="bg-brand-accent text-white hover:bg-brand-accent-hover transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center gap-2 cursor-pointer"
               >
                 <Phone className="w-4 h-4" />
-                Discuss Full Home Project
+                DISCUSS YOUR PROJECT
               </a>
               <Link
                 href="/contact"
                 className="bg-zinc-900 text-white hover:bg-zinc-800 transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2"
               >
-                Book Free Consultation
+                BOOK A FREE CONSULTATION
               </Link>
             </div>
           </div>
         </div>
 
-        {/* Key Features */}
-        <section className="mt-20 sm:mt-32 pt-16 border-t border-zinc-200">
-          <div className="max-w-4xl space-y-12">
-            <div>
-              <h2 className="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight text-foreground mb-4">
-                What Our Turnkey Package Includes
-              </h2>
-              <p className="text-zinc-600 font-light text-base leading-relaxed">
-                Our complete home interior service delivers cohesive aesthetics throughout your residence with transparent pricing and zero hidden costs.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              <div className="p-6 bg-zinc-50 border border-zinc-200 space-y-2">
-                <CheckCircle2 className="w-5 h-5 text-brand-accent" />
-                <h3 className="font-bold text-foreground uppercase tracking-wider text-sm">Modular Kitchen & Dining</h3>
-                <p className="text-xs text-zinc-500 font-light">Custom BWR marine ply kitchen, crockery cabinets, and dining wall panelling.</p>
-              </div>
-
-              <div className="p-6 bg-zinc-50 border border-zinc-200 space-y-2">
-                <CheckCircle2 className="w-5 h-5 text-brand-accent" />
-                <h3 className="font-bold text-foreground uppercase tracking-wider text-sm">Bedrooms & Wardrobe Suites</h3>
-                <p className="text-xs text-zinc-500 font-light">Floor-to-ceiling closets, bed back wall panelling, nightstands, and vanity units.</p>
-              </div>
-
-              <div className="p-6 bg-zinc-50 border border-zinc-200 space-y-2">
-                <CheckCircle2 className="w-5 h-5 text-brand-accent" />
-                <h3 className="font-bold text-foreground uppercase tracking-wider text-sm">Living Room & Foyer Consoles</h3>
-                <p className="text-xs text-zinc-500 font-light">Accent wall louvers, TV consoles, foyer shoe units, and CNC partition dividers.</p>
-              </div>
-
-              <div className="p-6 bg-zinc-50 border border-zinc-200 space-y-2">
-                <CheckCircle2 className="w-5 h-5 text-brand-accent" />
-                <h3 className="font-bold text-foreground uppercase tracking-wider text-sm">False Ceiling & Electrical Lighting</h3>
-                <p className="text-xs text-zinc-500 font-light">Seamless Gypsum false ceilings, COB spotlights, magnetic tracks, and LED cove wiring.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Internal Links */}
+        {/* Explore Services */}
         <section className="mt-20 pt-16 border-t border-zinc-200">
           <h2 className="text-xl sm:text-2xl font-bold uppercase tracking-tight text-foreground mb-6">
-            Explore Dedicated Service Areas
+            Explore Our Interior Design Services
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Link
@@ -176,7 +151,7 @@ export default function FullHomeInteriorPage() {
                   Modular Kitchen Design
                 </h3>
                 <p className="text-xs text-zinc-500 font-light mt-1">
-                  Waterproof marine ply kitchens and German soft-close fittings.
+                  Kitchens designed for your space, with smart storage and easy-to-use layouts.
                 </p>
               </div>
               <ArrowRight className="w-5 h-5 text-zinc-400 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
@@ -191,10 +166,34 @@ export default function FullHomeInteriorPage() {
                   Living Room Interior Design
                 </h3>
                 <p className="text-xs text-zinc-500 font-light mt-1">
-                  Architectural wall panelling, seating layouts, and TV consoles.
+                  Comfortable living rooms with TV units, wall designs, and practical furniture.
                 </p>
               </div>
               <ArrowRight className="w-5 h-5 text-zinc-400 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
+            </Link>
+          </div>
+
+          <div className="mt-6 flex flex-wrap items-center gap-2 text-xs text-zinc-500 font-light">
+            <span>Also explore:</span>
+            <Link
+              href="/wardrobe-design-jharsuguda"
+              className="text-zinc-700 hover:text-brand-accent underline underline-offset-2 transition-colors"
+            >
+              Wardrobe Design
+            </Link>
+            <span>•</span>
+            <Link
+              href="/tv-unit-design-jharsuguda"
+              className="text-zinc-700 hover:text-brand-accent underline underline-offset-2 transition-colors"
+            >
+              TV Unit Design
+            </Link>
+            <span>•</span>
+            <Link
+              href="/bedroom-interior-design-jharsuguda"
+              className="text-zinc-700 hover:text-brand-accent underline underline-offset-2 transition-colors"
+            >
+              Bedroom Interior Design
             </Link>
           </div>
         </section>
@@ -202,17 +201,17 @@ export default function FullHomeInteriorPage() {
         {/* CTA */}
         <section className="mt-20 py-16 px-8 bg-zinc-900 text-white text-center flex flex-col items-center space-y-6">
           <h2 className="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight">
-            Schedule a Full Home Interior Project Consultation
+            Let's Plan Your Dream Home
           </h2>
           <p className="text-zinc-400 text-sm max-w-xl font-light">
-            Contact Interiocore in Jharsuguda today to discuss your floor plan, 3D renderings, and turnkey timelines.
+            Tell us about your home and what you have in mind. Our team will help you explore design ideas, materials, and the next steps for your project in Jharsuguda.
           </p>
           <Link
             href="/contact"
             className="bg-brand-accent hover:bg-brand-accent-hover text-white transition-colors px-10 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2"
           >
             <Phone className="w-4 h-4" />
-            Book a Free Consultation
+            BOOK A FREE CONSULTATION
           </Link>
         </section>
       </main>
