@@ -93,7 +93,14 @@ export default function ModularKitchenPage() {
                 From L-shaped and U-shaped kitchens to straight and parallel layouts, we plan every kitchen around your space, cooking habits and storage needs. We also focus on durable materials, easy-to-use storage, quality hardware and clean, modern finishes.
               </p>
               <p>
-                Whether you have a small kitchen or a spacious home, InterioCore creates modular kitchen designs that make cooking, organising and everyday living easier.
+                Whether you have a small kitchen or a spacious home, InterioCore creates modular kitchen designs that make cooking, organising and everyday living easier. Looking for complete home solutions? Explore our comprehensive{" "}
+                <Link
+                  href="/interior-designer-in-jharsuguda/"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors font-medium"
+                >
+                  interior design services in Jharsuguda
+                </Link>
+                .
               </p>
               <p className="font-medium text-foreground">
                 Planning a modular kitchen in Jharsuguda? Let's design it around you.

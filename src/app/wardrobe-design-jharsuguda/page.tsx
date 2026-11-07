@@ -87,7 +87,14 @@ export default function WardrobeDesignPage() {
 
             <div className="text-zinc-600 text-lg font-light leading-relaxed space-y-4">
               <p>
-                Crafted with premium materials, soft-close hardware, and thoughtfully designed interiors for a refined everyday experience.
+                Crafted with premium materials, soft-close hardware, and thoughtfully designed interiors for a refined everyday experience. Part of our comprehensive{" "}
+                <Link
+                  href="/interior-designer-in-jharsuguda/"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-300 font-medium"
+                >
+                  interior design services in Jharsuguda
+                </Link>
+                .
               </p>
 
               {/* TODO: Human Review Needed */}

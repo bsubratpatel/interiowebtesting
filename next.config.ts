@@ -11,6 +11,18 @@ const nextConfig: NextConfig = {
       },
     ];
   },
+  async rewrites() {
+    return [
+      {
+        source: "/interior-designers-in-jharsuguda",
+        destination: "/interior-designer-in-jharsuguda",
+      },
+      {
+        source: "/interior-designers-in-jharsuguda/",
+        destination: "/interior-designer-in-jharsuguda",
+      },
+    ];
+  },
   async headers() {
     return [
       {

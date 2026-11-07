@@ -28,6 +28,13 @@ const navItems = [
     ],
   },
   {
+    name: "Cities",
+    path: "/interior-designer-in-jharsuguda/",
+    submenu: [
+      { name: "Jharsuguda", path: "/interior-designer-in-jharsuguda/" },
+    ],
+  },
+  {
     name: "Design Gallery",
     path: "/design-gallery",
   },
@@ -172,7 +179,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden xl:flex items-center gap-8">
+          <nav className="hidden xl:flex items-center gap-5 2xl:gap-8">
             {navItems.map((item) => {
               return (
                 <div 

@@ -87,7 +87,14 @@ export default function TVUnitDesignPage() {
 
             <div className="text-zinc-600 text-lg font-light leading-relaxed space-y-4">
               <p>
-                Bespoke entertainment units crafted with premium materials, ambient lighting, and smart storage to complement contemporary interiors.
+                Bespoke entertainment units crafted with premium materials, ambient lighting, and smart storage to complement contemporary interiors by our{" "}
+                <Link
+                  href="/interior-designer-in-jharsuguda/"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-300 font-medium"
+                >
+                  interior designers in Jharsuguda
+                </Link>
+                .
               </p>
 
               {/* TODO: Human Review Needed */}

@@ -64,12 +64,24 @@ function buildWhatsAppMessage({
   return `${intro}\n\nName: ${fullName.trim()}\nPhone: ${phone.trim()}\nLocation: ${city.trim()}${requirementSection}`;
 }
 
-export default function ContactForm() {
+interface ContactFormProps {
+  initialCity?: string;
+  initialService?: string;
+  title?: string;
+  subtitle?: string;
+}
+
+export default function ContactForm({
+  initialCity = "",
+  initialService = "",
+  title = "GET A FREE DESIGN CONSULTATION",
+  subtitle = "Tell us a little about your requirement and we’ll help you with the next step.",
+}: ContactFormProps = {}) {
   const [formData, setFormData] = useState({
     fullName: "",
     phone: "",
-    service: "",
-    city: "",
+    service: initialService,
+    city: initialCity,
     message: "",
   });
 
@@ -206,10 +218,10 @@ export default function ContactForm() {
       {/* Form Heading & Supporting Text */}
       <div className="mb-8">
         <h2 className="text-2xl sm:text-3xl font-extrabold uppercase tracking-tight text-foreground leading-tight">
-          GET A FREE DESIGN CONSULTATION
+          {title}
         </h2>
         <p className="text-zinc-600 text-sm sm:text-base font-light leading-relaxed mt-2">
-          Tell us a little about your requirement and we’ll help you with the next step.
+          {subtitle}
         </p>
       </div>
 

@@ -87,7 +87,14 @@ export default function LivingRoomInteriorPage() {
 
             <div className="text-zinc-600 text-lg font-light leading-relaxed space-y-4">
               <p>
-                Bespoke living room interiors featuring refined materials, custom furnishings, and sophisticated details that create a warm, inviting atmosphere.
+                Bespoke living room interiors featuring refined materials, custom furnishings, and sophisticated details that create a warm, inviting atmosphere. Explore how our{" "}
+                <Link
+                  href="/interior-designer-in-jharsuguda/"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-300 font-medium"
+                >
+                  interior design services in Jharsuguda
+                </Link>{" "}
+                can bring harmony to your entire living space.
               </p>
 
               {/* TODO: Human Review Needed */}

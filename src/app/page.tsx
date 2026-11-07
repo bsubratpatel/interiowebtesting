@@ -42,7 +42,14 @@ export default function Home() {
               {/* Body Text */}
               <div>
                 <p className="text-base sm:text-lg text-zinc-600 font-light leading-relaxed max-w-xl">
-                  Looking for a modular kitchen in Jharsuguda? We design beautiful and practical kitchens with smart storage, useful layouts, and premium finishes that make everyday cooking easier.
+                  Looking for modular kitchens or trusted{" "}
+                  <Link
+                    href="/interior-designer-in-jharsuguda/"
+                    className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors font-medium"
+                  >
+                    interior designers in Jharsuguda
+                  </Link>
+                  ? We design beautiful and practical spaces with smart storage, useful layouts, and premium finishes that make everyday living easier.
                 </p>
               </div>
 
@@ -169,7 +176,12 @@ export default function Home() {
       <section className="py-20 bg-zinc-50 border-t border-zinc-200 text-center">
         <div className="max-w-3xl mx-auto px-6 space-y-6">
           <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] block">
-            Jharsuguda Interior Design Studio
+            <Link
+              href="/interior-designer-in-jharsuguda/"
+              className="hover:underline transition-all"
+            >
+              Interior Design Services in Jharsuguda
+            </Link>
           </span>
           <h2 className="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-foreground">
             Ready to Build Your Dream Interior?

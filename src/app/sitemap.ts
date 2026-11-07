@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   const routes = [
     "",
+    "/interior-designer-in-jharsuguda",
     "/modular-kitchen-design-jharsuguda",
     "/wardrobe-design-jharsuguda",
     "/tv-unit-design-jharsuguda",

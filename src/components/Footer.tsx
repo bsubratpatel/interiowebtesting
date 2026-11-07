@@ -141,7 +141,14 @@ export default function Footer() {
             </li>
           </ul>
           <p className="mt-4 text-xs font-light text-zinc-400 leading-relaxed">
-            Interiocore — Interior Designer in Jharsuguda, Odisha, serving Jharsuguda, Brajarajnagar &amp; Sambalpur.
+            Interiocore —{" "}
+            <Link
+              href="/interior-designer-in-jharsuguda/"
+              className="text-zinc-400 hover:text-brand-accent underline underline-offset-2 transition-colors"
+            >
+              Interior Designer in Jharsuguda
+            </Link>
+            , Odisha, serving Jharsuguda, Brajarajnagar &amp; Sambalpur.
           </p>
         </div>
       </div>

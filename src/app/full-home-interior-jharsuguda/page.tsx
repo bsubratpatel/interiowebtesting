@@ -112,7 +112,14 @@ export default function FullHomeInteriorPage() {
               </p>
 
               <p className="bg-amber-50/50 p-4 border-l-2 border-amber-400 text-sm text-zinc-700">
-                We help design and complete your home interiors, from the first design to the final installation. Get help with layouts, materials, furniture, and lighting, all planned for your home.
+                We help design and complete your home interiors, from the first design to the final installation. As dedicated{" "}
+                <Link
+                  href="/interior-designer-in-jharsuguda/"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-400 font-semibold"
+                >
+                  interior designers in Jharsuguda
+                </Link>
+                , we provide personalized guidance with layouts, materials, furniture, and lighting planned specifically for your space.
               </p>
             </div>
 

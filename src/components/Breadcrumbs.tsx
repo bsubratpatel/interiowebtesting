@@ -51,7 +51,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
           {items.map((item, idx) => {
             const isLast = idx === items.length - 1;
             return (
-              <React.Fragment key={item.url}>
+              <React.Fragment key={`${item.name}-${idx}`}>
                 <ChevronRight className="w-3 h-3 text-zinc-400 shrink-0" />
                 {isLast ? (
                   <span className="font-semibold text-foreground shrink-0" aria-current="page">
