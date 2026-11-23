@@ -135,8 +135,8 @@ export default function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Mail className="h-4.5 w-4.5 text-brand-accent shrink-0" />
-              <a href="mailto:info@interiocore.com" className="hover:text-foreground transition-colors">
-                info@interiocore.com
+              <a href="mailto:interiocoremedia@gmail.com" className="hover:text-foreground transition-colors">
+                interiocoremedia@gmail.com
               </a>
             </li>
           </ul>

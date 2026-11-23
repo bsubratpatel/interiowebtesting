@@ -153,7 +153,7 @@ export default function PrivacyPolicyPage() {
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-brand-accent" />
-                <a href="mailto:info@interiocore.com" className="hover:text-brand-accent transition-colors">info@interiocore.com</a>
+                <a href="mailto:interiocoremedia@gmail.com" className="hover:text-brand-accent transition-colors">interiocoremedia@gmail.com</a>
               </div>
             </div>
           </section>
