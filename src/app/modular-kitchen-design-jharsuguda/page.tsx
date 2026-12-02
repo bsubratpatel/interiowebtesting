@@ -4,11 +4,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { Phone, CheckCircle2, ArrowRight } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Modular Kitchen Design in Jharsuguda | Interiocore",
+  title: "Modular Kitchen Services in Jharsuguda | InterioCore",
   description:
-    "Custom modular kitchen designs in Jharsuguda with waterproof marine ply, soft-close hardware, acrylic & laminate finishes. Get a free kitchen consultation today.",
+    "Explore custom modular kitchen services in Jharsuguda by InterioCore. Discover smart layouts, marine ply & soft-close finishes—book a free consult!",
   alternates: {
     canonical: "https://interiocore.com/modular-kitchen-design-jharsuguda",
   },
@@ -65,7 +66,7 @@ export default function ModularKitchenPage() {
           <div className="lg:col-span-7 relative h-[45dvh] sm:h-[65dvh] w-full overflow-hidden bg-zinc-100 border border-zinc-200">
             <Image
               src="/images/kitchen renders/kitchen (3).webp"
-              alt="Modular Kitchen Design in Jharsuguda by Interiocore"
+              alt="Modern U-shaped modular kitchen design in Jharsuguda featuring high-gloss cream cabinets, dark marble backsplash, built-in appliances, and warm under-cabinet lighting"
               fill
               priority
               decoding="async"
@@ -87,13 +88,13 @@ export default function ModularKitchenPage() {
 
             <div className="text-zinc-600 text-lg font-light leading-relaxed space-y-4">
               <p>
-                Beautiful, practical and made for everyday living. We design modular kitchens in Jharsuguda with smart storage, practical layouts and finishes that suit your home and lifestyle.
+                Beautiful, practical, and built for everyday living. Our modular kitchen services in Jharsuguda focus on smart storage, functional layouts, and finishes tailored to your home and lifestyle.
               </p>
               <p>
-                From L-shaped and U-shaped kitchens to straight and parallel layouts, we plan every kitchen around your space, cooking habits and storage needs. We also focus on durable materials, easy-to-use storage, quality hardware and clean, modern finishes.
+                From L-shaped and U-shaped kitchens to straight and parallel layouts, our modular kitchen designers plan every detail around your space, cooking habits, and storage needs. We create customised modular kitchens using durable materials, easy-to-use storage, quality hardware, and clean, modern finishes.
               </p>
               <p>
-                Whether you have a small kitchen or a spacious home, InterioCore creates modular kitchen designs that make cooking, organising and everyday living easier. Looking for complete home solutions? Explore our comprehensive{" "}
+                Whether you have a compact kitchen or a spacious home, InterioCore handles everything from layout planning to modular kitchen installation in Jharsuguda so cooking and organising feel effortless. Looking for complete home solutions? Explore our comprehensive{" "}
                 <Link
                   href="/interior-designer-in-jharsuguda/"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors font-medium"
@@ -103,7 +104,7 @@ export default function ModularKitchenPage() {
                 .
               </p>
               <p className="font-medium text-foreground">
-                Planning a modular kitchen in Jharsuguda? Let's design it around you.
+                Planning a new kitchen or upgrading an existing one? Let's design it around you.
               </p>
             </div>
 
@@ -111,22 +112,21 @@ export default function ModularKitchenPage() {
               Starting ₹1.5 lakh onwards
             </div>
 
-            <div className="pt-2 flex flex-wrap gap-4">
+            <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a
-                href="https://wa.me/919776991699?text=Hi%2C%20I%27m%20interested%20in%20a%20Modular%20Kitchen%20design%20in%20Jharsuguda."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-brand-accent text-white hover:bg-brand-accent-hover transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center gap-2 cursor-pointer"
+                href="#enquiry-form"
+                className="bg-brand-accent text-white hover:bg-brand-accent-hover transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer shadow-md"
               >
-                <Phone className="w-4 h-4" />
-                Discuss Kitchen Project
+                Book a Free Consultation
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </a>
-              <Link
-                href="/contact"
-                className="bg-zinc-900 text-white hover:bg-zinc-800 transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2"
+              <a
+                href="tel:+919776991699"
+                className="bg-zinc-900 text-white hover:bg-zinc-800 transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer"
               >
-                Book Free Consultation
-              </Link>
+                <Phone className="w-4 h-4" aria-hidden="true" />
+                Call Now
+              </a>
             </div>
           </div>
         </div>
@@ -136,10 +136,10 @@ export default function ModularKitchenPage() {
           <div className="max-w-4xl space-y-12">
             <div>
               <h2 className="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight text-foreground mb-4">
-                Key Modular Kitchen Layout Options
+                Customised Modular Kitchen Layouts &amp; Materials
               </h2>
               <p className="text-zinc-600 font-light text-base leading-relaxed">
-                Whether you have an L-shaped, Parallel, U-shaped, or Island kitchen floor plan, our senior designers tailor every cabinet, cutlery tray, and appliance module to your exact room dimensions.
+                Whether you have an L-shaped, parallel, U-shaped, or island kitchen floor plan, our design team tailors every cabinet, cutlery tray, and appliance module to your exact room dimensions.
               </p>
             </div>
 
@@ -209,6 +209,18 @@ export default function ModularKitchenPage() {
           </div>
         </section>
 
+        {/* Existing Enquiry Form */}
+        <section id="enquiry-form" className="mt-20 pt-16 border-t border-zinc-200 scroll-mt-28">
+          <div className="max-w-2xl mx-auto shadow-lg border border-zinc-200 bg-white">
+            <ContactForm
+              initialCity="Jharsuguda"
+              initialService="Modular Kitchen"
+              title="GET A FREE KITCHEN CONSULTATION"
+              subtitle="Share your kitchen requirements and we'll get in touch to discuss your design."
+            />
+          </div>
+        </section>
+
         {/* Book Free Consultation CTA Block */}
         <section className="mt-20 py-16 px-8 bg-zinc-900 text-white text-center flex flex-col items-center space-y-6">
           <h2 className="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight">
@@ -217,13 +229,22 @@ export default function ModularKitchenPage() {
           <p className="text-zinc-400 text-sm max-w-xl font-light">
             Contact Interiocore today for a 100% free site consultation and 3D kitchen layout quote in Jharsuguda.
           </p>
-          <Link
-            href="/contact"
-            className="bg-brand-accent hover:bg-brand-accent-hover text-white transition-colors px-10 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2"
-          >
-            <Phone className="w-4 h-4" />
-            Book a Free Consultation
-          </Link>
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto">
+            <a
+              href="#enquiry-form"
+              className="bg-brand-accent hover:bg-brand-accent-hover text-white transition-colors px-10 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer"
+            >
+              Book a Free Consultation
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </a>
+            <a
+              href="tel:+919776991699"
+              className="bg-transparent border border-zinc-600 hover:border-brand-accent text-white hover:text-brand-accent transition-colors px-8 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer"
+            >
+              <Phone className="w-4 h-4" aria-hidden="true" />
+              Call Now
+            </a>
+          </div>
         </section>
       </main>
     </div>
