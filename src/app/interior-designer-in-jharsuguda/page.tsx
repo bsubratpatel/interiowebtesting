@@ -169,6 +169,45 @@ export default function JharsugudaLandingPage() {
     ],
   };
 
+  const planningServices = [
+    {
+      title: "Modular Kitchen",
+      description:
+        "Functional kitchen layouts with smart storage, durable materials, and clean modern finishes.",
+      image: "/images/kitchen renders/kitchen (3).webp",
+      alt: "Modern modular kitchen design in Jharsuguda",
+      whatsappMessage:
+        "Hi InterioCore, I am interested in modular kitchen design in Jharsuguda. Please share more details.",
+    },
+    {
+      title: "Wardrobe",
+      description:
+        "Custom sliding and hinged wardrobes planned to maximise bedroom storage and organisation.",
+      image: "/images/wardrobe/wardrobe (1).webp",
+      alt: "Custom wardrobe design in Jharsuguda",
+      whatsappMessage:
+        "Hi InterioCore, I am interested in wardrobe design in Jharsuguda. Please share more details.",
+    },
+    {
+      title: "Living Room",
+      description:
+        "Comfortable living room designs with TV units, wall panelling, lighting, and balanced layouts.",
+      image: "/images/living room/living_room (1).webp",
+      alt: "Modern living room interior design in Jharsuguda",
+      whatsappMessage:
+        "Hi InterioCore, I am interested in living room interior design in Jharsuguda. Please share more details.",
+    },
+    {
+      title: "Complete Home Interiors",
+      description:
+        "End-to-end interior planning for kitchens, wardrobes, bedrooms, and living areas under one roof.",
+      image: "/images/kitchen renders/kitchen (10).webp",
+      alt: "Complete home interior design in Jharsuguda",
+      whatsappMessage:
+        "Hi InterioCore, I am interested in complete home interiors in Jharsuguda. Please share more details.",
+    },
+  ];
+
   const services = [
     {
       title: "Modular Kitchen Design",
@@ -275,6 +314,11 @@ export default function JharsugudaLandingPage() {
 
   const whyChoosePoints = [
     {
+      title: "In-House Manufacturing",
+      description:
+        "With our own in-house manufacturing capability, we stay closely involved in how cabinetry and woodwork are planned, finished, and prepared to suit your home.",
+    },
+    {
       title: "Designs Based on Individual Requirements",
       description:
         "Every home is distinct. We tailor our design approach around your exact floor plan, lifestyle preferences, and practical needs rather than applying rigid templates.",
@@ -356,83 +400,109 @@ export default function JharsugudaLandingPage() {
       />
 
       <main>
-        {/* SECTION 1: HERO + ENQUIRY FORM */}
+        {/* SECTION 1: HERO */}
         <section
           id="hero"
-          className="relative w-full bg-white border-b border-zinc-200/70 pt-8 pb-14 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24"
+          className="relative w-full bg-white border-b border-zinc-200/70 pt-10 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28"
         >
           <div className="max-w-[1600px] mx-auto px-6 lg:px-12 w-full">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-              {/* Left Column: Heading, Supporting Copy & Primary Action */}
-              <div className="lg:col-span-7 flex flex-col justify-center space-y-6 sm:space-y-8 lg:pr-6">
-                <div>
-                  <span className="text-xs sm:text-sm font-bold text-brand-accent uppercase tracking-[0.2em] block">
-                    JHARSUGUDA, ODISHA
-                  </span>
-                </div>
-
-                <div>
-                  <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight text-foreground leading-[1.08]">
-                    Interior Designers in Jharsuguda – Design Your Home With Interiocore
-                  </h1>
-                </div>
-
-                <div>
-                  <p className="text-base sm:text-lg text-zinc-600 font-light leading-relaxed max-w-2xl">
-                    Planning your dream home or upgrading your existing space? Interiocore helps you explore interior design solutions based on your space, style and requirements.
-                  </p>
-                </div>
-
-                {/* Natural context highlighting services */}
-                <div className="border-l-2 border-brand-accent pl-4 py-2 bg-zinc-50 max-w-xl">
-                  <p className="text-xs sm:text-sm text-zinc-700 font-normal leading-relaxed">
-                    Whether you are seeking an experienced <strong>home interior designer in Jharsuguda</strong> for a modular kitchen or full home interiors, we guide you through practical layouts and finish selections.
-                  </p>
-                </div>
-
-                {/* CTA Buttons */}
-                <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-                  <a
-                    href="#enquiry-form"
-                    className="bg-brand-accent hover:bg-brand-accent-hover text-white transition-all hover:scale-[1.02] shadow-md rounded-none h-14 sm:h-16 px-8 sm:px-10 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-3 active:scale-95 duration-200 cursor-pointer"
-                  >
-                    Let&apos;s Discuss Your Project
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </a>
-                  <a
-                    href="https://wa.me/919776991699?text=Hi%20InterioCore!%20I'm%20looking%20for%20an%20interior%20designer%20in%20Jharsuguda.%20I'd%20like%20to%20discuss%20my%20project."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="bg-transparent border border-zinc-300 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors rounded-none h-14 sm:h-16 px-6 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer"
-                  >
-                    <MessageCircle className="w-4 h-4 text-[#25D366]" aria-hidden="true" />
-                    WhatsApp Us
-                  </a>
-                </div>
-
-                {/* Direct Contact Phone */}
-                <div className="pt-1 flex items-center gap-2 text-xs text-zinc-500 font-light">
-                  <Phone className="w-3.5 h-3.5 text-brand-accent" aria-hidden="true" />
-                  <span>Prefer to speak directly? Call us at </span>
-                  <a
-                    href="tel:+919776991699"
-                    className="font-bold text-foreground hover:text-brand-accent underline transition-colors"
-                  >
-                    +91 97769 91699
-                  </a>
-                </div>
+            <div className="max-w-4xl flex flex-col justify-center space-y-6 sm:space-y-8">
+              <div>
+                <span className="text-xs sm:text-sm font-bold text-brand-accent uppercase tracking-[0.2em] block">
+                  JHARSUGUDA, ODISHA
+                </span>
               </div>
 
-              {/* Right Column: Reused Homepage Enquiry Form (Source of Truth) */}
-              <div id="enquiry-form" className="lg:col-span-5 w-full scroll-mt-28">
-                <div className="shadow-lg border border-zinc-200 bg-white">
-                  <ContactForm
-                    initialCity="Jharsuguda"
-                    title="ENQUIRE ABOUT YOUR PROJECT"
-                    subtitle="Share your requirement and we will get in touch to discuss your interior design."
-                  />
-                </div>
+              <div>
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight text-foreground leading-[1.08]">
+                  Interior Design &amp; Modular Kitchen Services in Jharsuguda
+                </h1>
               </div>
+
+              <div>
+                <p className="text-base sm:text-lg lg:text-xl text-zinc-600 font-light leading-relaxed max-w-2xl">
+                  From modular kitchens and wardrobes to complete home interiors, we help you plan and design spaces that suit your home, lifestyle and requirements.
+                </p>
+              </div>
+
+              {/* Short Trust Statement */}
+              <div className="border-l-2 border-brand-accent pl-4 py-2 bg-zinc-50 w-fit max-w-full">
+                <p className="text-sm sm:text-base font-semibold text-foreground tracking-wide">
+                  Thoughtful Interior Design. In-House Manufacturing.
+                </p>
+              </div>
+
+              {/* Primary & Secondary CTAs */}
+              <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                <a
+                  href="tel:+919776991699"
+                  className="bg-brand-accent hover:bg-brand-accent-hover text-white transition-all hover:scale-[1.02] shadow-md rounded-none min-h-[56px] sm:min-h-[64px] px-8 sm:px-10 py-4 text-sm sm:text-base font-bold tracking-[0.08em] uppercase flex items-center justify-center gap-3 active:scale-95 duration-200 cursor-pointer text-center sm:whitespace-nowrap"
+                >
+                  <Phone className="w-5 h-5 shrink-0" aria-hidden="true" />
+                  <span>CALL NOW: +91 97769 91699</span>
+                </a>
+                <a
+                  href="https://wa.me/919776991699?text=Hi%20InterioCore!%20I'm%20looking%20for%20an%20interior%20designer%20in%20Jharsuguda.%20I'd%20like%20to%20discuss%20my%20project."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-white border-2 border-brand-secondary hover:border-brand-accent text-brand-secondary hover:text-brand-accent transition-all rounded-none min-h-[56px] sm:min-h-[64px] px-8 sm:px-10 py-4 text-sm sm:text-base font-bold tracking-[0.08em] uppercase flex items-center justify-center gap-3 cursor-pointer text-center sm:whitespace-nowrap"
+                >
+                  <MessageCircle className="w-5 h-5 text-[#25D366] shrink-0" aria-hidden="true" />
+                  <span>CHAT ON WHATSAPP</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* WHAT ARE YOU PLANNING? */}
+        <section className="py-16 sm:py-24 bg-zinc-50/60 border-b border-zinc-200/70">
+          <div className="max-w-[1600px] mx-auto px-6 lg:px-12">
+            <div className="max-w-3xl mb-10 sm:mb-14">
+              <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] block mb-2">
+                SERVICES
+              </span>
+              <h2 className="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-foreground leading-[1.1]">
+                What Are You Planning?
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+              {planningServices.map((item) => (
+                <div
+                  key={item.title}
+                  className="group border border-zinc-200/80 bg-white hover:border-brand-accent transition-all duration-300 flex flex-col justify-between overflow-hidden shadow-xs hover:shadow-md"
+                >
+                  <div className="relative h-56 w-full overflow-hidden bg-zinc-100">
+                    <Image
+                      src={item.image}
+                      alt={item.alt}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    />
+                  </div>
+                  <div className="p-6 flex flex-col flex-1 justify-between space-y-5">
+                    <div className="space-y-2">
+                      <h3 className="text-lg font-extrabold uppercase tracking-tight text-foreground">
+                        {item.title}
+                      </h3>
+                      <p className="text-sm text-zinc-600 font-light leading-relaxed">
+                        {item.description}
+                      </p>
+                    </div>
+                    <a
+                      href={`https://wa.me/919776991699?text=${encodeURIComponent(item.whatsappMessage)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-2 w-full h-12 px-4 bg-white border border-zinc-300 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors text-xs font-bold tracking-[0.12em] uppercase cursor-pointer"
+                    >
+                      <MessageCircle className="w-4 h-4 text-[#25D366] shrink-0" aria-hidden="true" />
+                      <span>Enquire on WhatsApp</span>
+                    </a>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </section>
@@ -601,7 +671,7 @@ export default function JharsugudaLandingPage() {
                 Why Discuss Your Interior Project With Interiocore?
               </h2>
               <p className="text-zinc-600 text-base sm:text-lg font-light leading-relaxed mt-4">
-                Designing a home is a personal journey. Here is how we approach every interior project with dedication, practical thinking, and attention to detail.
+                Designing a home is a personal journey. With InterioCore&apos;s in-house manufacturing capability, you can openly discuss your design ideas, materials, finishes, and space requirements before moving ahead with your project.
               </p>
             </div>
 
@@ -697,28 +767,53 @@ export default function JharsugudaLandingPage() {
               GET IN TOUCH
             </span>
             <h2 className="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-foreground">
-              Planning Your Home Interior in Jharsuguda?
+              Planning Your Home Interiors in Jharsuguda?
             </h2>
             <p className="text-zinc-600 text-base sm:text-lg font-light leading-relaxed">
-              Tell us about your space and what you have in mind. Let&apos;s discuss your interior design requirements.
+              Discuss your design, materials, finishes, and space requirements with our team. Reach us directly by phone or WhatsApp, or use the enquiry form below.
             </p>
-            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4">
               <a
-                href="#enquiry-form"
-                className="w-full sm:w-auto bg-brand-accent hover:bg-brand-accent-hover text-white transition-all px-10 h-14 sm:h-16 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 shadow-md cursor-pointer"
+                href="tel:+919776991699"
+                className="w-full sm:w-auto bg-brand-accent hover:bg-brand-accent-hover text-white transition-all hover:scale-[1.02] px-10 min-h-[56px] sm:min-h-[64px] py-4 text-sm font-bold tracking-[0.12em] uppercase flex items-center justify-center gap-3 shadow-md cursor-pointer"
               >
-                Get a Free Consultation
-                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                <Phone className="w-5 h-5 shrink-0" aria-hidden="true" />
+                <span>CALL NOW</span>
               </a>
               <a
                 href="https://wa.me/919776991699?text=Hi%20InterioCore!%20I'm%20planning%20interior%20work%20in%20Jharsuguda%20and%20would%20like%20to%20discuss%20with%20a%20designer."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto bg-transparent border border-zinc-300 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors px-8 h-14 sm:h-16 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full sm:w-auto bg-white border-2 border-brand-secondary hover:border-brand-accent text-brand-secondary hover:text-brand-accent transition-all px-8 min-h-[56px] sm:min-h-[64px] py-4 text-sm font-bold tracking-[0.12em] uppercase flex items-center justify-center gap-3 cursor-pointer"
               >
-                <MessageCircle className="w-4 h-4 text-[#25D366]" aria-hidden="true" />
-                Chat on WhatsApp
+                <MessageCircle className="w-5 h-5 text-[#25D366] shrink-0" aria-hidden="true" />
+                <span>CHAT ON WHATSAPP</span>
               </a>
+            </div>
+            <p className="text-sm text-zinc-600 font-medium pt-1">
+              Official Studio Number:{" "}
+              <a
+                href="tel:+919776991699"
+                className="text-foreground hover:text-brand-accent underline transition-colors"
+              >
+                +91 97769 91699
+              </a>
+            </p>
+          </div>
+        </section>
+
+        {/* ENQUIRY FORM */}
+        <section
+          id="enquiry-form"
+          className="py-16 sm:py-24 bg-white border-b border-zinc-200/70 scroll-mt-28"
+        >
+          <div className="max-w-2xl mx-auto px-6 lg:px-12">
+            <div className="shadow-lg border border-zinc-200 bg-white">
+              <ContactForm
+                initialCity="Jharsuguda"
+                title="ENQUIRE ABOUT YOUR PROJECT"
+                subtitle="Share your requirement and we will get in touch to discuss your interior design."
+              />
             </div>
           </div>
         </section>
