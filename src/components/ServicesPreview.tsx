@@ -105,7 +105,7 @@ export default function ServicesPreview() {
                   <p className="text-zinc-600 text-sm font-light leading-relaxed">
                     {service.desc}
                   </p>
-                  <div className="text-xs font-semibold text-zinc-400">
+                  <div className="text-xs font-semibold text-zinc-500">
                     {service.price}
                   </div>
                 </div>

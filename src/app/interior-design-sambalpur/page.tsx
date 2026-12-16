@@ -339,7 +339,7 @@ export default function SambalpurLandingPage() {
                   rel="noopener noreferrer"
                   className="bg-white border-2 border-brand-secondary hover:border-brand-accent text-brand-secondary hover:text-brand-accent transition-all rounded-none min-h-[56px] sm:min-h-[64px] px-8 sm:px-10 py-4 text-sm sm:text-base font-bold tracking-[0.08em] uppercase flex items-center justify-center gap-3 cursor-pointer text-center sm:whitespace-nowrap"
                 >
-                  <MessageCircle className="w-5 h-5 text-[#25D366] shrink-0" aria-hidden="true" />
+                  <MessageCircle className="w-5 h-5 text-[#15803D] shrink-0" aria-hidden="true" />
                   <span>CHAT ON WHATSAPP</span>
                 </a>
               </div>
@@ -395,7 +395,7 @@ export default function SambalpurLandingPage() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center gap-2 w-full h-12 px-4 bg-white border border-zinc-300 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors text-xs font-bold tracking-[0.12em] uppercase cursor-pointer"
                     >
-                      <MessageCircle className="w-4 h-4 text-[#25D366] shrink-0" aria-hidden="true" />
+                      <MessageCircle className="w-4 h-4 text-[#15803D] shrink-0" aria-hidden="true" />
                       <span>Enquire on WhatsApp</span>
                     </a>
                   </div>
@@ -627,7 +627,7 @@ export default function SambalpurLandingPage() {
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto bg-white border-2 border-brand-secondary hover:border-brand-accent text-brand-secondary hover:text-brand-accent transition-all px-8 min-h-[56px] sm:min-h-[64px] py-4 text-sm font-bold tracking-[0.12em] uppercase flex items-center justify-center gap-3 cursor-pointer"
               >
-                <MessageCircle className="w-5 h-5 text-[#25D366] shrink-0" aria-hidden="true" />
+                <MessageCircle className="w-5 h-5 text-[#15803D] shrink-0" aria-hidden="true" />
                 <span>CHAT ON WHATSAPP</span>
               </a>
             </div>

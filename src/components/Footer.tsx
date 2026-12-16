@@ -140,18 +140,18 @@ export default function Footer() {
               </a>
             </li>
           </ul>
-          <p className="mt-4 text-xs font-light text-zinc-400 leading-relaxed">
+          <p className="mt-4 text-xs font-light text-zinc-500 leading-relaxed">
             Interiocore —{" "}
             <Link
               href="/interior-designer-in-jharsuguda/"
-              className="text-zinc-400 hover:text-brand-accent underline underline-offset-2 transition-colors"
+              className="text-zinc-500 hover:text-brand-accent underline underline-offset-2 transition-colors"
             >
               Interior Designer in Jharsuguda
             </Link>
             , Odisha, serving Jharsuguda, Brajarajnagar &amp;{" "}
             <Link
               href="/interior-design-sambalpur"
-              className="text-zinc-400 hover:text-brand-accent underline underline-offset-2 transition-colors"
+              className="text-zinc-500 hover:text-brand-accent underline underline-offset-2 transition-colors"
             >
               Sambalpur
             </Link>
@@ -160,7 +160,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="max-w-[1600px] mx-auto pt-8 border-t border-zinc-200/80 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-400 text-center md:text-left">
+      <div className="max-w-[1600px] mx-auto pt-8 border-t border-zinc-200/80 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-500 text-center md:text-left">
         <p>© {new Date().getFullYear()} Interiocore. All rights reserved. Made for luxury spaces.</p>
         <div className="flex items-center gap-6">
           <Link href="/privacy-policy" className="hover:text-brand-accent transition-colors">

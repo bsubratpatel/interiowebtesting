@@ -166,7 +166,7 @@ export default function MaterialsSection({ initialData }: { initialData?: Record
             )}
           </>
         ) : (
-          <div className="py-20 text-center text-zinc-400 text-sm font-light uppercase tracking-wider">
+          <div className="py-20 text-center text-zinc-500 text-sm font-light uppercase tracking-wider">
             No material images found in directory.
           </div>
         )}

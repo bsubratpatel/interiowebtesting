@@ -281,7 +281,7 @@ export default function ContactForm({
             onFocus={handleStartInteraction}
             onChange={handleChange}
             onBlur={handleBlur}
-            className={`w-full h-14 px-4 bg-white border text-foreground placeholder:text-zinc-400 text-sm sm:text-base transition-colors rounded-none outline-none ${
+            className={`w-full h-14 px-4 bg-white border text-foreground placeholder:text-zinc-500 text-sm sm:text-base transition-colors rounded-none outline-none ${
               errors.fullName
                 ? "border-red-500 focus:border-red-600 focus:ring-1 focus:ring-red-600"
                 : "border-zinc-300 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
@@ -320,7 +320,7 @@ export default function ContactForm({
             onFocus={handleStartInteraction}
             onChange={handleChange}
             onBlur={handleBlur}
-            className={`w-full h-14 px-4 bg-white border text-foreground placeholder:text-zinc-400 text-sm sm:text-base transition-colors rounded-none outline-none ${
+            className={`w-full h-14 px-4 bg-white border text-foreground placeholder:text-zinc-500 text-sm sm:text-base transition-colors rounded-none outline-none ${
               errors.phone
                 ? "border-red-500 focus:border-red-600 focus:ring-1 focus:ring-red-600"
                 : "border-zinc-300 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
@@ -362,7 +362,7 @@ export default function ContactForm({
                 errors.service
                   ? "border-red-500 focus:border-red-600 focus:ring-1 focus:ring-red-600"
                   : "border-zinc-300 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
-              } ${formData.service ? "text-foreground" : "text-zinc-400"}`}
+              } ${formData.service ? "text-foreground" : "text-zinc-500"}`}
             >
               <option value="" disabled>
                 Select a service
@@ -411,7 +411,7 @@ export default function ContactForm({
             onFocus={handleStartInteraction}
             onChange={handleChange}
             onBlur={handleBlur}
-            className={`w-full h-14 px-4 bg-white border text-foreground placeholder:text-zinc-400 text-sm sm:text-base transition-colors rounded-none outline-none ${
+            className={`w-full h-14 px-4 bg-white border text-foreground placeholder:text-zinc-500 text-sm sm:text-base transition-colors rounded-none outline-none ${
               errors.city
                 ? "border-red-500 focus:border-red-600 focus:ring-1 focus:ring-red-600"
                 : "border-zinc-300 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
@@ -436,7 +436,7 @@ export default function ContactForm({
             className="block text-xs font-bold uppercase tracking-[0.12em] text-foreground mb-2"
           >
             SHORT MESSAGE{" "}
-            <span className="text-zinc-400 font-normal text-[11px] normal-case tracking-normal ml-1">
+            <span className="text-zinc-500 font-normal text-[11px] normal-case tracking-normal ml-1">
               (Optional)
             </span>
           </label>
@@ -448,7 +448,7 @@ export default function ContactForm({
             value={formData.message}
             onFocus={handleStartInteraction}
             onChange={handleChange}
-            className="w-full p-4 bg-white border border-zinc-300 text-foreground placeholder:text-zinc-400 text-sm sm:text-base focus:border-brand-accent focus:ring-1 focus:ring-brand-accent outline-none transition-colors rounded-none resize-y min-h-[110px]"
+            className="w-full p-4 bg-white border border-zinc-300 text-foreground placeholder:text-zinc-500 text-sm sm:text-base focus:border-brand-accent focus:ring-1 focus:ring-brand-accent outline-none transition-colors rounded-none resize-y min-h-[110px]"
           />
         </div>
 

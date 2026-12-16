@@ -18,7 +18,7 @@ export default function ContactSection() {
           {/* Details */}
           <div className="space-y-16">
             <div>
-              <h3 className="text-sm font-bold text-zinc-400 uppercase tracking-[0.2em] mb-6 block">Studio Location</h3>
+              <h3 className="text-sm font-bold text-zinc-500 uppercase tracking-[0.2em] mb-6 block">Studio Location</h3>
               <p className="text-2xl font-bold uppercase tracking-tight text-foreground leading-snug">
                 Jharsuguda, Odisha, India
               </p>
@@ -36,7 +36,7 @@ export default function ContactSection() {
             </div>
 
             <div>
-              <h3 className="text-sm font-bold text-zinc-400 uppercase tracking-[0.2em] mb-6 block">Direct Inquiry</h3>
+              <h3 className="text-sm font-bold text-zinc-500 uppercase tracking-[0.2em] mb-6 block">Direct Inquiry</h3>
               <div className="space-y-4 flex flex-col">
                 <a
                   href="tel:+919776991699"
@@ -69,7 +69,7 @@ export default function ContactSection() {
             <h3 className="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight text-foreground text-center group-hover:scale-105 transition-transform duration-500">
               Follow Our<br/> Journey
             </h3>
-            <span className="mt-8 text-xs font-bold text-zinc-400 uppercase tracking-[0.2em] group-hover:text-brand-accent transition-colors duration-500">
+            <span className="mt-8 text-xs font-bold text-zinc-500 uppercase tracking-[0.2em] group-hover:text-brand-accent transition-colors duration-500">
               @interiocore
             </span>
             <div className="absolute inset-0 border border-zinc-200/50 scale-[0.95] group-hover:scale-[0.97] transition-transform duration-500"></div>

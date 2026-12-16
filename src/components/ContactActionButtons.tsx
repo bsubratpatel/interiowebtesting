@@ -30,7 +30,7 @@ export default function ContactActionButtons() {
             source: "sidebar_whatsapp_us",
           })
         }
-        className="w-full bg-[#25D366] hover:bg-[#1EBE5D] text-white transition-all duration-200 h-14 sm:h-16 px-8 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-3 shadow-md hover:shadow-lg active:scale-[0.99] cursor-pointer rounded-none outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2"
+        className="w-full bg-[#15803D] hover:bg-[#166534] text-white transition-all duration-200 h-14 sm:h-16 px-8 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-3 shadow-md hover:shadow-lg active:scale-[0.99] cursor-pointer rounded-none outline-none focus-visible:ring-2 focus-visible:ring-[#15803D] focus-visible:ring-offset-2"
         aria-label="Chat with InterioCore on WhatsApp at +91 9776991699"
       >
         <MessageCircle className="w-4 h-4" aria-hidden="true" />

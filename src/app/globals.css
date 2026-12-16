@@ -10,16 +10,17 @@
   --font-heading: var(--font-poppins), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   
   /* Primary Brand colors */
-  --color-brand-accent: #FF7A00;       /* Vibrant Orange */
-  --color-brand-accent-hover: #E06A00; /* Hover state for CTAs */
-  --color-brand-secondary: #081B3A;    /* Deep Navy Blue */
-  --color-inverse: #6B7280;            /* Soft Gray */
-  --color-raised: rgba(255, 122, 0, 0.08); /* Accent highlight background */
+  --color-brand-accent: #C2410C;            /* Accessible Deep Orange (5.18:1 on #FFF, 4.83:1 on #F8F7F4) */
+  --color-brand-accent-hover: #9A3412;      /* Hover state for CTAs (7.31:1 on #FFF, 6.82:1 on #F8F7F4) */
+  --color-brand-accent-decorative: #E8621A; /* Original decorative brand orange */
+  --color-brand-secondary: #081B3A;         /* Deep Navy Blue */
+  --color-inverse: #59606D;                 /* Accessible Soft Gray (5.91:1 on #F8F7F4) */
+  --color-raised: rgba(232, 98, 26, 0.08);  /* Accent highlight background */
   
   /* Redefining grey/zinc shades for global consistency with design system */
   --color-zinc-300: #D1D5DB;
   --color-zinc-400: #9CA3AF;
-  --color-zinc-500: #6B7280;           /* Soft Gray - secondary text */
+  --color-zinc-500: #59606D;           /* Accessible Soft Gray - secondary text (5.91:1 on #F8F7F4, 6.33:1 on #FFF) */
   --color-zinc-600: #2B2B2B;           /* Dark Charcoal - body text */
   --color-zinc-700: #1F2937;
   --color-zinc-800: #081B3A;           /* Re-map dark zinc to Navy Blue for headings */
@@ -83,7 +84,7 @@
   --secondary: #F0EDE6;                /* Darker Off-White for muted backgrounds */
   --secondary-foreground: #2B2B2B;
   --muted: #F0EDE6;
-  --muted-foreground: #6B7280;         /* Soft Gray for secondary text */
+  --muted-foreground: #59606D;         /* Accessible Soft Gray for secondary text (5.91:1 on #F8F7F4) */
   --accent: #F0EDE6;
   --accent-foreground: #081B3A;
   --destructive: #EF4444;
