@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import LazySection from "@/components/LazySection";
 import Footer from "@/components/Footer";
 import FloatingCTAGroup from "@/components/FloatingCTAGroup";
 import BackToTopButton from "@/components/BackToTopButton";
@@ -225,7 +226,9 @@ export default function RootLayout({
       >
         <Navbar />
         <main className="flex-1 flex flex-col">{children}</main>
-        <Footer />
+        <LazySection height="350px">
+          <Footer />
+        </LazySection>
         <FloatingCTAGroup />
         <BackToTopButton />
       </body>

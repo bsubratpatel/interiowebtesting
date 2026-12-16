@@ -373,6 +373,9 @@ export default function SambalpurLandingPage() {
                       src={item.image}
                       alt={item.alt}
                       fill
+                      loading="lazy"
+                      decoding="async"
+                      quality={70}
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     />
@@ -502,6 +505,9 @@ export default function SambalpurLandingPage() {
                   src="/images/kitchen renders/kitchen (5).webp"
                   alt="Parallel modular kitchen cabinetry design concept supporting Sambalpur home interiors"
                   fill
+                  loading="lazy"
+                  decoding="async"
+                  quality={70}
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 40vw"
                 />
