@@ -119,7 +119,14 @@ export default function FullHomeInteriorPage() {
                 >
                   interior designers in Jharsuguda
                 </Link>
-                , we provide personalized guidance with layouts, materials, furniture, and lighting planned specifically for your space.
+                , we provide personalized guidance with layouts, materials, furniture, and lighting planned specifically for your space. From our Jharsuguda studio and in-house manufacturing unit, we also welcome{" "}
+                <Link
+                  href="/interior-design-sambalpur"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-400 font-semibold"
+                >
+                  home interior enquiries from Sambalpur
+                </Link>
+                .
               </p>
             </div>
 

@@ -101,6 +101,13 @@ export default function ModularKitchenPage() {
                 >
                   interior design services in Jharsuguda
                 </Link>
+                . From our Jharsuguda studio and in-house manufacturing unit, we also support{" "}
+                <Link
+                  href="/interior-design-sambalpur"
+                  className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors font-medium"
+                >
+                  modular kitchen and interior design enquiries in Sambalpur
+                </Link>
                 .
               </p>
               <p className="font-medium text-foreground">

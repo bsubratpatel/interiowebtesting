@@ -148,7 +148,14 @@ export default function Footer() {
             >
               Interior Designer in Jharsuguda
             </Link>
-            , Odisha, serving Jharsuguda, Brajarajnagar &amp; Sambalpur.
+            , Odisha, serving Jharsuguda, Brajarajnagar &amp;{" "}
+            <Link
+              href="/interior-design-sambalpur"
+              className="text-zinc-400 hover:text-brand-accent underline underline-offset-2 transition-colors"
+            >
+              Sambalpur
+            </Link>
+            .
           </p>
         </div>
       </div>

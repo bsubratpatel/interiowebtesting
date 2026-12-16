@@ -715,7 +715,14 @@ export default function JharsugudaLandingPage() {
                     We welcome discussions on diverse residential requirements — from custom <strong>modular kitchens in Jharsuguda</strong> to full apartment setups, duplex residences, and targeted room renovations.
                   </p>
                   <p>
-                    Alongside Jharsuguda town, our team can discuss and support projects in nearby areas such as <strong>Brajarajnagar</strong> and <strong>Sambalpur</strong>.
+                    Alongside Jharsuguda town, our team supports enquiries from nearby areas such as <strong>Brajarajnagar</strong> and{" "}
+                    <Link
+                      href="/interior-design-sambalpur"
+                      className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors font-semibold"
+                    >
+                      Sambalpur
+                    </Link>{" "}
+                    directly from our Jharsuguda studio and in-house manufacturing facility.
                   </p>
                   <p>
                     Getting started is straightforward: you can share your requirements through the consultation form on this website, connect with us on WhatsApp, or call our team to plan a discussion.
