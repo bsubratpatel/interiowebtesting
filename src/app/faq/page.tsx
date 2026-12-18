@@ -6,11 +6,11 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQSection from "@/components/FAQSection";
 
 export const metadata: Metadata = {
-  title: "Modular Kitchen FAQs in Sambalpur | Interiocore",
+  title: "Frequently Asked Questions | Interiocore Jharsuguda",
   description:
-    "Find answers to common questions about modular kitchen prices, 3D kitchen design, materials, and installation timelines in Sambalpur, Odisha.",
+    "Find answers to common questions about modular kitchen prices, design timelines, consultation fees, and turnkey interior execution in Jharsuguda.",
   alternates: {
-    canonical: "https://mymodularkitchen.space/faq",
+    canonical: "https://interiocore.com/faq",
   },
 };
 
@@ -18,54 +18,46 @@ export default function FAQPage() {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "@id": "https://mymodularkitchen.space/faq#faq",
+    "@id": "https://interiocore.com/faq#faq",
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Do you provide modular kitchen services in Sambalpur?",
+        "name": "Who is the best interior designer in Jharsuguda?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Interiocore provides end-to-end modular kitchen design, factory-made manufacturing, and professional installation across Sambalpur, Odisha.",
+          "text": "Interiocore is widely recognized as a top-rated interior design studio in Jharsuguda, Odisha. We specialize in luxury modular kitchens, bespoke wardrobes, living room designs, and full home turnkey interiors with over 45+ completed projects.",
         },
       },
       {
         "@type": "Question",
-        "name": "How much does a modular kitchen cost?",
+        "name": "How much does a modular kitchen cost in Jharsuguda?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Modular kitchen prices at Interiocore start from ₹1.5 Lakh onwards depending on your kitchen layout (L-shaped, U-shaped, parallel, or straight), material selection, finishes, and hardware options. We provide transparent, itemized estimates.",
+          "text": "Modular kitchen prices in Jharsuguda at Interiocore start from ₹1.5 Lakh onwards depending on layout, material selection (laminates, acrylic, veneer), hardware options, and space dimensions. We offer free design consultations and transparent pricing.",
         },
       },
       {
         "@type": "Question",
-        "name": "Can I get a customised kitchen design?",
+        "name": "Do you provide interior design services outside Jharsuguda?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Every modular kitchen is custom-designed around your room dimensions, cooking habits, appliance placement, and storage needs.",
+          "text": "Yes, in addition to Jharsuguda town, Interiocore serves surrounding regions across Odisha including Brajarajnagar, Sambalpur, and neighboring cities.",
         },
       },
       {
         "@type": "Question",
-        "name": "Do you provide 3D kitchen visualisation?",
+        "name": "How long does a full home interior project take?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Before manufacturing begins, we create realistic 3D kitchen designs so you can review layouts, colours, and finishes virtually and request adjustments.",
+          "text": "A typical full home interior project takes between 30 to 45 days from 3D design approval to factory fabrication and final site installation.",
         },
       },
       {
         "@type": "Question",
-        "name": "What materials are available?",
+        "name": "Do you offer a free consultation?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We offer boiling-water-resistant (BWP) marine plywood, HDHMR boards, high-gloss acrylic, laminates, veneer, PU lacquer finishes, quartz countertops, and soft-close German hardware.",
-        },
-      },
-      {
-        "@type": "Question",
-        "name": "How can I request a quotation?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "You can request a free modular kitchen consultation and quotation by calling +91 97769 91699, chatting on WhatsApp, or submitting the enquiry form on our Contact page.",
+          "text": "Yes! Interiocore offers 100% free initial design consultations via phone, WhatsApp (+91 97769 91699), or in-person at our studio in Jharsuguda.",
         },
       },
     ],
@@ -95,7 +87,7 @@ export default function FAQPage() {
             Frequently Asked Questions
           </h1>
           <p className="text-zinc-500 font-light text-base max-w-2xl mt-4 leading-relaxed">
-            Everything you need to know about our modular kitchen design process, 3D visualisation, pricing, materials, and installation in Sambalpur.
+            Everything you need to know about our design process, pricing, material warranties, and site installation in Jharsuguda.
           </p>
         </div>
 

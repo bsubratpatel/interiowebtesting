@@ -50,7 +50,7 @@ export default function AboutSection() {
 
             <div className="space-y-5 text-zinc-600 font-light text-base sm:text-lg leading-relaxed">
               <p>
-                InterioCore is an interior design and modular kitchen studio serving Sambalpur, Odisha, helping homeowners create beautiful, comfortable, and practical spaces. From factory-made modular kitchens and wardrobes to TV units and complete home interiors, we design every space around how you live.
+                InterioCore is an interior design studio based in Jharsuguda, helping homeowners create beautiful, comfortable, and practical spaces. From modular kitchens and wardrobes to TV units and complete home interiors, we design every space around how you live.
               </p>
               <p>
                 We focus on smart layouts, quality materials, useful storage, and designs that look good for years. Our goal is simple: to make your home more beautiful, more organized, and more comfortable to live in.

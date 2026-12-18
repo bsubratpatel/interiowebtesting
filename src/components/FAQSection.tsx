@@ -5,34 +5,29 @@ import { ChevronDown } from "lucide-react";
 
 const faqData = [
   {
-    question: "Do you provide modular kitchen services in Sambalpur?",
+    question: "Who is the best interior designer in Jharsuguda?",
     answer:
-      "Yes. Interiocore provides end-to-end modular kitchen design, factory-made manufacturing, and professional installation across Sambalpur, Odisha.",
+      "Interiocore is widely recognized as a top-rated interior design studio in Jharsuguda, Odisha. We specialize in luxury modular kitchens, bespoke wardrobes, living room designs, and full home turnkey interiors with over 45+ completed projects.",
   },
   {
-    question: "How much does a modular kitchen cost?",
+    question: "How much does a modular kitchen cost in Jharsuguda?",
     answer:
-      "Modular kitchen prices at Interiocore start from ₹1.5 Lakh onwards depending on your kitchen layout (L-shaped, U-shaped, parallel, or straight), material selection, finishes, and hardware options. We provide transparent, itemized estimates.",
+      "Modular kitchen prices in Jharsuguda at Interiocore start from ₹1.5 Lakh onwards depending on layout, material selection (laminates, acrylic, veneer), hardware options, and space dimensions. We offer free design consultations and transparent pricing.",
   },
   {
-    question: "Can I get a customised kitchen design?",
+    question: "Do you provide interior design services outside Jharsuguda?",
     answer:
-      "Yes. Every modular kitchen is custom-designed around your room dimensions, cooking habits, appliance placement, and storage needs.",
+      "Yes, in addition to Jharsuguda town, Interiocore serves surrounding regions across Odisha including Brajarajnagar, Sambalpur, and neighboring cities.",
   },
   {
-    question: "Do you provide 3D kitchen visualisation?",
+    question: "How long does a full home interior project take?",
     answer:
-      "Yes. Before manufacturing begins, we create realistic 3D kitchen designs so you can review layouts, colours, and finishes virtually and request adjustments.",
+      "A typical full home interior project takes between 30 to 45 days from 3D design approval to factory fabrication and final site installation.",
   },
   {
-    question: "What materials are available?",
+    question: "Do you offer a free consultation?",
     answer:
-      "We offer boiling-water-resistant (BWP) marine plywood, HDHMR boards, high-gloss acrylic, laminates, veneer, PU lacquer finishes, quartz countertops, and soft-close German hardware.",
-  },
-  {
-    question: "How can I request a quotation?",
-    answer:
-      "You can request a free modular kitchen consultation and quotation by calling +91 97769 91699, chatting on WhatsApp, or submitting the enquiry form on our Contact page.",
+      "Yes! Interiocore offers 100% free initial design consultations via phone, WhatsApp (+91 97769 91699), or in-person at our studio in Jharsuguda.",
   },
 ];
 

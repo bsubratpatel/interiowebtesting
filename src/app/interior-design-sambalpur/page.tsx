@@ -17,9 +17,9 @@ export const metadata: Metadata = {
   title: "Interior Design & Modular Kitchen in Sambalpur | InterioCore",
   description:
     "Looking for interior design and modular kitchen services in Sambalpur? Explore customised kitchens, wardrobes and complete home interiors by InterioCore.",
-  metadataBase: new URL("https://mymodularkitchen.space"),
+  metadataBase: new URL("https://interiocore.com"),
   alternates: {
-    canonical: "https://mymodularkitchen.space/interior-design-sambalpur",
+    canonical: "https://interiocore.com/interior-design-sambalpur",
   },
   keywords: [
     "Interior design services in Sambalpur",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     title: "Interior Design & Modular Kitchen in Sambalpur | InterioCore",
     description:
       "Looking for interior design and modular kitchen services in Sambalpur? Explore customised kitchens, wardrobes and complete home interiors by InterioCore.",
-    url: "https://mymodularkitchen.space/interior-design-sambalpur",
+    url: "https://interiocore.com/interior-design-sambalpur",
     siteName: "InterioCore",
     locale: "en_IN",
     type: "website",
@@ -114,7 +114,7 @@ const planningHighlights = [
       "Guidance on core boards, countertops, laminates, acrylics, and hardware",
       "Dedicated space for chimneys, built-in ovens, sinks, and daily cookware",
     ],
-    href: "/modular-kitchen-design-sambalpur",
+    href: "/modular-kitchen-design-jharsuguda",
     linkLabel: "Explore Modular Kitchen Details",
   },
   {
@@ -126,7 +126,7 @@ const planningHighlights = [
       "Custom internal layouts with hanging sections, drawers, and shelving",
       "Finish options chosen to blend cleanly with bedroom walls and lighting",
     ],
-    href: "/wardrobe-design-sambalpur",
+    href: "/wardrobe-design-jharsuguda",
     linkLabel: "Explore Wardrobe Details",
   },
   {
@@ -138,7 +138,7 @@ const planningHighlights = [
       "Living room focal points including TV consoles and wall panelling",
       "Practical room-by-room scoping so nothing essential is overlooked",
     ],
-    href: "/full-home-interior-sambalpur",
+    href: "/full-home-interior-jharsuguda",
     linkLabel: "Explore Complete Home Interiors",
   },
 ];
@@ -166,29 +166,29 @@ const consultationSteps = [
     step: "04",
     title: "Scope & Next Steps",
     description:
-      "Once the plan feels right, we align on the agreed scope of woodwork, factory-made manufacturing, and installation in Sambalpur.",
+      "Once the plan feels right, we align on the agreed scope of woodwork, manufacturing coordination from Jharsuguda, and execution steps.",
   },
 ];
 
 const serviceLinks = [
   {
     title: "Modular Kitchen Design",
-    href: "/modular-kitchen-design-sambalpur",
+    href: "/modular-kitchen-design-jharsuguda",
     summary: "Layout ideas, storage modules, and material choices for Indian cooking.",
   },
   {
     title: "Wardrobe Design",
-    href: "/wardrobe-design-sambalpur",
+    href: "/wardrobe-design-jharsuguda",
     summary: "Sliding and hinged closets planned around bedroom clearance and storage.",
   },
   {
     title: "Living Room Interiors",
-    href: "/living-room-interior-design-sambalpur",
+    href: "/living-room-interior-design-jharsuguda",
     summary: "TV unit concepts, wall panelling, and seating arrangements for family spaces.",
   },
   {
     title: "Bedroom Interiors",
-    href: "/bedroom-interior-design-sambalpur",
+    href: "/bedroom-interior-design-jharsuguda",
     summary: "Calm, functional bedroom layouts combining storage, lighting, and finishes.",
   },
   {
@@ -205,34 +205,34 @@ const serviceLinks = [
 
 const faqItems = [
   {
-    question: "Do you provide modular kitchen services in Sambalpur?",
+    question: "How does InterioCore handle interior design projects in Sambalpur?",
     answer:
-      "Yes. InterioCore provides end-to-end modular kitchen design, factory-made manufacturing, and professional installation for homeowners in Sambalpur, Odisha.",
+      "Our studio and in-house manufacturing unit are based in Jharsuguda, Odisha. We welcome enquiries from homeowners in Sambalpur, discuss your layout, material, and finish requirements directly, and plan woodwork and modular cabinetry to suit your home.",
   },
   {
-    question: "Can I get a customised kitchen design?",
+    question: "Does InterioCore have an office in Sambalpur?",
     answer:
-      "Yes. Every modular kitchen is custom-designed around your room dimensions, cooking habits, appliance placement, and storage needs—whether L-shaped, U-shaped, parallel, or straight.",
+      "No. InterioCore operates from our studio on Main Road, Jharsuguda, Odisha, and supports enquiries from nearby cities including Sambalpur. You can start the discussion over phone, WhatsApp, or the online enquiry form before deciding on the next step.",
   },
   {
-    question: "Do you provide 3D kitchen visualisation?",
+    question: "Can I enquire only for a modular kitchen or wardrobe?",
     answer:
-      "Yes. Before manufacturing begins, we prepare realistic 3D kitchen designs so you can review layouts, colours, and finishes virtually and request adjustments.",
+      "Yes. You do not need to plan an entire house at once. Many homeowners reach out for a single modular kitchen, a bedroom wardrobe, or a TV unit, and we scope the discussion around the exact space you want to improve.",
   },
   {
     question: "How is the cost of a modular kitchen or home interior decided?",
     answer:
-      "Project cost depends on room dimensions, layout complexity, choice of core board and shutter finishes, countertop stone, and hardware accessories. After understanding your requirements, we provide transparent options that fit your budget.",
+      "Project cost depends on room dimensions, layout complexity, choice of core board and shutter finishes, countertop stone, and hardware accessories. After understanding your requirements, we can discuss options that fit your preferred budget range.",
   },
   {
-    question: "What materials and finishes are available?",
+    question: "What materials and finishes can we discuss during consultation?",
     answer:
-      "You can choose from boiling-water-resistant (BWP) marine plywood, HDHMR boards, high-gloss acrylic, laminate and PU finishes, quartz countertops, and soft-close German hardware.",
+      "You can review options such as moisture-resistant plywood, laminate and acrylic shutter finishes, countertop materials, and soft-close storage hardware so the final selections match your cooking habits, upkeep preferences, and room lighting.",
   },
   {
-    question: "How can I request a quotation in Sambalpur?",
+    question: "How do I start a home interior discussion from Sambalpur?",
     answer:
-      "Simply call +91 97769 91699, chat on WhatsApp, or fill in the enquiry form on this page with your name, phone number, and requirement to schedule a free consultation and quotation.",
+      "Simply call +91 97769 91699, message us on WhatsApp, or fill in the enquiry form on this page with your name, phone number, and what you are planning. Sharing basic room measurements or photos helps make the first conversation more useful.",
   },
 ];
 
@@ -242,16 +242,16 @@ export default function SambalpurLandingPage() {
     "@graph": [
       {
         "@type": "Service",
-        "@id": "https://mymodularkitchen.space/interior-design-sambalpur#service",
+        "@id": "https://interiocore.com/interior-design-sambalpur#service",
         "name": "Interior Design Services in Sambalpur",
         "serviceType": "Interior Design",
-        "url": "https://mymodularkitchen.space/interior-design-sambalpur",
+        "url": "https://interiocore.com/interior-design-sambalpur",
         "description":
           "Interior design consultation covering modular kitchens, customised wardrobes, and complete home interiors for homeowners in Sambalpur, Odisha.",
         "provider": {
           "@type": "Organization",
           "name": "InterioCore",
-          "url": "https://mymodularkitchen.space",
+          "url": "https://interiocore.com",
           "telephone": "+919776991699",
         },
         "areaServed": {
@@ -261,7 +261,7 @@ export default function SambalpurLandingPage() {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://mymodularkitchen.space/interior-design-sambalpur#faq",
+        "@id": "https://interiocore.com/interior-design-sambalpur#faq",
         "mainEntity": faqItems.map((item) => ({
           "@type": "Question",
           "name": item.question,
@@ -289,6 +289,7 @@ export default function SambalpurLandingPage() {
       {/* Breadcrumb Navigation */}
       <Breadcrumbs
         items={[
+          { name: "Cities", url: "/#cities" },
           { name: "Sambalpur", url: "/interior-design-sambalpur" },
         ]}
       />
@@ -461,7 +462,7 @@ export default function SambalpurLandingPage() {
           </div>
         </section>
 
-        {/* Factory-Made Manufacturing for Sambalpur */}
+        {/* In-House Manufacturing in Jharsuguda Supporting Sambalpur */}
         <section
           id="manufacturing"
           className="py-16 sm:py-24 bg-zinc-50/60 border-b border-zinc-200/70"
@@ -470,31 +471,31 @@ export default function SambalpurLandingPage() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
               <div className="lg:col-span-7 space-y-6">
                 <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] block">
-                  FACTORY-MADE PRECISION
+                  IN-HOUSE MANUFACTURING
                 </span>
                 <h2 className="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-foreground leading-[1.1]">
-                  Factory-Made Modular Kitchens for Homes in Sambalpur
+                  Crafted in Jharsuguda, Supporting Homes in Sambalpur
                 </h2>
                 <div className="space-y-4 text-zinc-600 text-base font-light leading-relaxed">
                   <p>
-                    InterioCore delivers factory-made modular kitchens and custom interiors tailored for <strong>Sambalpur, Odisha</strong>. The same design team that plans your 3D kitchen layout, materials, and finishes also oversees precision manufacturing and final site installation.
+                    InterioCore&apos;s studio and in-house manufacturing setup are located in <strong>Jharsuguda, Odisha</strong>. For homeowners enquiring from Sambalpur, this means the same team that discusses your layout, materials, and finishes also stays directly connected to how modular cabinetry and woodwork are prepared.
                   </p>
                   <p>
-                    Instead of relying on inconsistent site-carpentry or disconnected third-party workshops, factory fabrication keeps dimensions, edge banding, shutter alignment, and soft-close storage fittings accurate to your approved 3D drawings.
+                    Instead of handing your drawings off to disconnected third-party workshops, having manufacturing in-house helps keep dimensions, edge finishes, shutter alignment, and storage fittings consistent with what was approved during planning.
                   </p>
                   <p>
-                    From initial laser measurement and 3D visualisation to delivery and installation in Sambalpur, every stage is managed under one roof—starting with a free phone, WhatsApp, or on-site consultation.
+                    We are upfront about our location: we do not operate a separate showroom in Sambalpur. Instead, we support projects across western Odisha directly from Jharsuguda—starting with clear phone, WhatsApp, or form-based consultations.
                   </p>
                 </div>
 
                 <div className="pt-2 flex flex-wrap gap-3 text-xs font-bold uppercase tracking-wider text-zinc-700">
                   <span className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-white border border-zinc-200">
                     <MapPin className="w-3.5 h-3.5 text-brand-accent" aria-hidden="true" />
-                    Service Area: Sambalpur, Odisha
+                    Studio &amp; Manufacturing: Jharsuguda
                   </span>
                   <span className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-white border border-zinc-200">
                     <MapPin className="w-3.5 h-3.5 text-brand-accent" aria-hidden="true" />
-                    3D Design, Manufacturing &amp; Installation
+                    Enquiries Welcome: Sambalpur &amp; Nearby Areas
                   </span>
                 </div>
               </div>
@@ -502,7 +503,7 @@ export default function SambalpurLandingPage() {
               <div className="lg:col-span-5 relative h-80 sm:h-96 w-full border border-zinc-200 bg-zinc-100 overflow-hidden">
                 <Image
                   src="/images/kitchen renders/kitchen (5).webp"
-                  alt="Parallel modular kitchen cabinetry design concept for Sambalpur home interiors"
+                  alt="Parallel modular kitchen cabinetry design concept supporting Sambalpur home interiors"
                   fill
                   loading="lazy"
                   decoding="async"
@@ -516,7 +517,7 @@ export default function SambalpurLandingPage() {
                     INTERIOCORE STUDIO
                   </p>
                   <p className="text-xs text-zinc-600 font-normal mt-0.5">
-                    Sambalpur, Odisha
+                    Main Road, Jharsuguda, Odisha 768201
                   </p>
                 </div>
               </div>

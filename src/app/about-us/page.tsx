@@ -9,11 +9,11 @@ import ProcessSection from "@/components/ProcessSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 
 export const metadata: Metadata = {
-  title: "About Interiocore | Modular Kitchen & Interior Studio in Sambalpur",
+  title: "About Interiocore | Top Interior Design Studio in Jharsuguda",
   description:
-    "Learn about Interiocore — Sambalpur's modular kitchen and interior design studio specializing in factory-made kitchens, wardrobes, living rooms, and turnkey home interiors.",
+    "Learn about Interiocore — Jharsuguda's leading interior design studio specializing in modular kitchens, wardrobes, living rooms, and turnkey home interiors.",
   alternates: {
-    canonical: "https://mymodularkitchen.space/about-us",
+    canonical: "https://interiocore.com/about-us",
   },
 };
 
@@ -28,9 +28,6 @@ export default function AboutUsPage() {
       />
 
       <main>
-        <h1 className="sr-only">
-          About Interiocore — Modular Kitchen &amp; Interior Design Studio in Sambalpur
-        </h1>
         {/* Main About Section Component */}
         <AboutSection />
 
@@ -52,7 +49,7 @@ export default function AboutUsPage() {
           </h2>
           <p className="text-zinc-400 text-sm max-w-xl font-light">
             {/* TODO: Human Review Needed */}
-            Speak with our design team in Sambalpur for personalized advice, 3D renderings, and transparent project estimates.
+            Speak with our founding design team in Jharsuguda for personalized advice, 3D renderings, and transparent project estimates.
           </p>
           <Link
             href="/contact"

@@ -7,11 +7,11 @@ import { LazyGallery } from "@/components/LazyClientComponents";
 import { getGalleryData } from "@/lib/dataFetcher";
 
 export const metadata: Metadata = {
-  title: "Modular Kitchen & Interior Design Gallery | Interiocore Sambalpur",
+  title: "Interior Design Gallery & Project Portfolio | Interiocore Jharsuguda",
   description:
-    "Explore Interiocore's portfolio of modular kitchens, wardrobes, TV units, bedroom designs, and living room interiors for homes in Sambalpur, Odisha.",
+    "Explore Interiocore's portfolio of completed modular kitchens, wardrobes, TV units, bedroom designs, and living room interiors in Jharsuguda, Odisha.",
   alternates: {
-    canonical: "https://mymodularkitchen.space/design-gallery",
+    canonical: "https://interiocore.com/design-gallery",
   },
 };
 
@@ -36,7 +36,7 @@ export default function DesignGalleryPage() {
             Our Curated Design Gallery
           </h1>
           <p className="text-zinc-500 font-light text-base max-w-2xl mt-4 leading-relaxed">
-            Browse through real project renders and executed modular kitchen and living spaces for homes in Sambalpur, Odisha.
+            Browse through real project renders and executed living spaces created for families in Jharsuguda and across Odisha.
           </p>
         </div>
 
@@ -50,7 +50,7 @@ export default function DesignGalleryPage() {
           </h2>
           <p className="text-zinc-400 text-sm max-w-xl font-light">
             {/* TODO: Human Review Needed */}
-            Schedule a site consultation in Sambalpur to turn your favorite gallery concepts into custom 3D designs for your home.
+            Schedule a site consultation in Jharsuguda to turn your favorite gallery concepts into custom 3D designs for your home.
           </p>
           <Link
             href="/contact"

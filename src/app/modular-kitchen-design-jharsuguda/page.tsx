@@ -7,11 +7,11 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Modular Kitchen Services in Sambalpur | InterioCore",
+  title: "Modular Kitchen Services in Jharsuguda | InterioCore",
   description:
-    "Explore custom modular kitchen services in Sambalpur by InterioCore. Discover smart layouts, marine ply & soft-close finishes—book a free consult!",
+    "Explore custom modular kitchen services in Jharsuguda by InterioCore. Discover smart layouts, marine ply & soft-close finishes—book a free consult!",
   alternates: {
-    canonical: "https://mymodularkitchen.space/modular-kitchen-design-sambalpur",
+    canonical: "https://interiocore.com/modular-kitchen-design-jharsuguda",
   },
 };
 
@@ -19,15 +19,17 @@ export default function ModularKitchenPage() {
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Modular Kitchen Design Sambalpur",
+    "name": "Modular Kitchen Design Jharsuguda",
     "serviceType": "Interior Design / Kitchen Remodeling",
     "provider": {
-      "@type": "Organization",
+      "@type": "LocalBusiness",
       "name": "Interiocore",
       "telephone": "+919776991699",
-      "url": "https://mymodularkitchen.space",
+      "url": "https://interiocore.com",
     },
     "areaServed": [
+      { "@type": "City", "name": "Jharsuguda" },
+      { "@type": "City", "name": "Brajarajnagar" },
       { "@type": "City", "name": "Sambalpur" },
     ],
     "description":
@@ -53,7 +55,7 @@ export default function ModularKitchenPage() {
       <Breadcrumbs
         items={[
           { name: "Services", url: "/#services" },
-          { name: "Modular Kitchen Design", url: "/modular-kitchen-design-sambalpur" },
+          { name: "Modular Kitchen Design", url: "/modular-kitchen-design-jharsuguda" },
         ]}
       />
 
@@ -64,7 +66,7 @@ export default function ModularKitchenPage() {
           <div className="lg:col-span-7 relative h-[45dvh] sm:h-[65dvh] w-full overflow-hidden bg-zinc-100 border border-zinc-200">
             <Image
               src="/images/kitchen renders/kitchen (3).webp"
-              alt="Modern U-shaped modular kitchen design in Sambalpur featuring high-gloss cream cabinets, dark marble backsplash, built-in appliances, and warm under-cabinet lighting"
+              alt="Modern U-shaped modular kitchen design in Jharsuguda featuring high-gloss cream cabinets, dark marble backsplash, built-in appliances, and warm under-cabinet lighting"
               fill
               priority
               decoding="async"
@@ -80,26 +82,26 @@ export default function ModularKitchenPage() {
                 The Heart of Your Home
               </span>
               <h1 className="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-foreground leading-[1.1]">
-                Modular Kitchen Design in Sambalpur
+                Modular Kitchen Design in Jharsuguda
               </h1>
             </div>
 
             <div className="text-zinc-600 text-lg font-light leading-relaxed space-y-4">
               <p>
-                Beautiful, practical, and built for everyday living. Our modular kitchen services in Sambalpur focus on smart storage, functional layouts, and finishes tailored to your home and lifestyle.
+                Beautiful, practical, and built for everyday living. Our modular kitchen services in Jharsuguda focus on smart storage, functional layouts, and finishes tailored to your home and lifestyle.
               </p>
               <p>
                 From L-shaped and U-shaped kitchens to straight and parallel layouts, our modular kitchen designers plan every detail around your space, cooking habits, and storage needs. We create customised modular kitchens using durable materials, easy-to-use storage, quality hardware, and clean, modern finishes.
               </p>
               <p>
-                Whether you have a compact kitchen or a spacious home, InterioCore handles everything from layout planning to modular kitchen installation in Sambalpur so cooking and organising feel effortless. Looking for complete home solutions? Explore our comprehensive{" "}
+                Whether you have a compact kitchen or a spacious home, InterioCore handles everything from layout planning to modular kitchen installation in Jharsuguda so cooking and organising feel effortless. Looking for complete home solutions? Explore our comprehensive{" "}
                 <Link
-                  href="/interior-design-sambalpur"
+                  href="/interior-designer-in-jharsuguda/"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors font-medium"
                 >
-                  interior design services in Sambalpur
+                  interior design services in Jharsuguda
                 </Link>
-                . From our Sambalpur studio and in-house manufacturing unit, we also support{" "}
+                . From our Jharsuguda studio and in-house manufacturing unit, we also support{" "}
                 <Link
                   href="/interior-design-sambalpur"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors font-medium"
@@ -179,11 +181,11 @@ export default function ModularKitchenPage() {
         {/* Internal Links to Other Services */}
         <section className="mt-20 pt-16 border-t border-zinc-200">
           <h2 className="text-xl sm:text-2xl font-bold uppercase tracking-tight text-foreground mb-6">
-            Explore Complementary Interior Services in Sambalpur
+            Explore Complementary Interior Services in Jharsuguda
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Link
-              href="/wardrobe-design-sambalpur"
+              href="/wardrobe-design-jharsuguda"
               className="p-6 bg-zinc-50 border border-zinc-200 hover:border-brand-accent transition-all group flex items-center justify-between"
             >
               <div>
@@ -198,7 +200,7 @@ export default function ModularKitchenPage() {
             </Link>
 
             <Link
-              href="/living-room-interior-design-sambalpur"
+              href="/living-room-interior-design-jharsuguda"
               className="p-6 bg-zinc-50 border border-zinc-200 hover:border-brand-accent transition-all group flex items-center justify-between"
             >
               <div>
@@ -218,7 +220,7 @@ export default function ModularKitchenPage() {
         <section id="enquiry-form" className="mt-20 pt-16 border-t border-zinc-200 scroll-mt-28">
           <div className="max-w-2xl mx-auto shadow-lg border border-zinc-200 bg-white">
             <ContactForm
-              initialCity="Sambalpur"
+              initialCity="Jharsuguda"
               initialService="Modular Kitchen"
               title="GET A FREE KITCHEN CONSULTATION"
               subtitle="Share your kitchen requirements and we'll get in touch to discuss your design."
@@ -232,7 +234,7 @@ export default function ModularKitchenPage() {
             Ready to Plan Your Dream Modular Kitchen?
           </h2>
           <p className="text-zinc-400 text-sm max-w-xl font-light">
-            Contact Interiocore today for a 100% free site consultation and 3D kitchen layout quote in Sambalpur.
+            Contact Interiocore today for a 100% free site consultation and 3D kitchen layout quote in Jharsuguda.
           </p>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 w-full sm:w-auto">
             <a

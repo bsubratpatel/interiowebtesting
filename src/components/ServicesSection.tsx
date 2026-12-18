@@ -6,12 +6,12 @@ export default function ServicesSection() {
   const servicesData = [
     {
       id: "services-kitchen",
-      title: "Modular Kitchen Design in Sambalpur",
+      title: "Modular Kitchen Design in Jharsuguda",
       subtitle: "The Heart of Your Home",
       desc: (
         <div className="space-y-3">
           <p>
-            Beautiful, practical and made for everyday living. We design modular kitchens in Sambalpur with smart storage, practical layouts and finishes that suit your home and lifestyle.
+            Beautiful, practical and made for everyday living. We design modular kitchens in Jharsuguda with smart storage, practical layouts and finishes that suit your home and lifestyle.
           </p>
           <p>
             From L-shaped and U-shaped kitchens to straight and parallel layouts, we plan every kitchen around your space, cooking habits and storage needs. We also focus on durable materials, easy-to-use storage, quality hardware and clean, modern finishes.
@@ -20,7 +20,7 @@ export default function ServicesSection() {
             Whether you have a small kitchen or a spacious home, InterioCore creates modular kitchen designs that make cooking, organising and everyday living easier.
           </p>
           <p className="font-medium text-foreground">
-            Planning a modular kitchen in Sambalpur? Let's design it around you.
+            Planning a modular kitchen in Jharsuguda? Let's design it around you.
           </p>
         </div>
       ),
@@ -81,7 +81,7 @@ export default function ServicesSection() {
       <section className="pt-24 max-w-[1600px] mx-auto px-6 lg:px-12">
         <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] mb-4 block">Expertise</span>
         <h2 className="text-5xl sm:text-7xl font-extrabold uppercase tracking-tighter text-foreground leading-[1]">
-          Our Services in Sambalpur
+          Our Services in Jharsuguda
         </h2>
       </section>
 

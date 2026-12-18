@@ -7,11 +7,11 @@ import { LazyMaterials } from "@/components/LazyClientComponents";
 import { getMaterialsData } from "@/lib/dataFetcher";
 
 export const metadata: Metadata = {
-  title: "Premium Kitchen & Interior Materials Palette | Interiocore Sambalpur",
+  title: "Premium Interior Materials & Finishes Palette | Interiocore",
   description:
-    "Discover Interiocore's curated collection of waterproof marine plywood, acrylics, veneers, German hardware, and quartz finishes for Sambalpur homes.",
+    "Discover Interiocore's curated collection of waterproof marine plywood, acrylics, veneers, German hardware, and quartz finishes for Jharsuguda homes.",
   alternates: {
-    canonical: "https://mymodularkitchen.space/materials-finishes",
+    canonical: "https://interiocore.com/materials-finishes",
   },
 };
 
@@ -50,7 +50,7 @@ export default function MaterialsFinishesPage() {
           </h2>
           <p className="text-zinc-400 text-sm max-w-xl font-light">
             {/* TODO: Human Review Needed */}
-            Schedule a consultation in Sambalpur to inspect physical wood samples, hardware fittings, and quartz countertop swatches in person.
+            Visit our studio in Jharsuguda to inspect physical wood samples, hardware fittings, and quartz countertop swatches in person.
           </p>
           <Link
             href="/contact"

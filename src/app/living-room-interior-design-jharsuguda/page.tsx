@@ -6,11 +6,11 @@ import { Phone, CheckCircle2, ArrowRight } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Living Room Interior Design Services in Sambalpur | Interiocore",
+  title: "Living Room Interior Design Services in Jharsuguda | Interiocore",
   description:
-    "Luxury living room interior design in Sambalpur. Bespoke wall panelling, ceiling designs, partition screens, and custom TV consoles. Schedule a free design session.",
+    "Luxury living room interior design in Jharsuguda. Bespoke wall panelling, ceiling designs, partition screens, and custom TV consoles. Schedule a free design session.",
   alternates: {
-    canonical: "https://mymodularkitchen.space/living-room-interior-design-sambalpur",
+    canonical: "https://interiocore.com/living-room-interior-design-jharsuguda",
   },
 };
 
@@ -18,15 +18,17 @@ export default function LivingRoomInteriorPage() {
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Living Room Interior Design Sambalpur",
+    "name": "Living Room Interior Design Jharsuguda",
     "serviceType": "Interior Design / Living Room Concepts",
     "provider": {
-      "@type": "Organization",
+      "@type": "LocalBusiness",
       "name": "Interiocore",
       "telephone": "+919776991699",
-      "url": "https://mymodularkitchen.space",
+      "url": "https://interiocore.com",
     },
     "areaServed": [
+      { "@type": "City", "name": "Jharsuguda" },
+      { "@type": "City", "name": "Brajarajnagar" },
       { "@type": "City", "name": "Sambalpur" },
     ],
     "description":
@@ -52,7 +54,7 @@ export default function LivingRoomInteriorPage() {
       <Breadcrumbs
         items={[
           { name: "Services", url: "/#services" },
-          { name: "Living Room Interior Design", url: "/living-room-interior-design-sambalpur" },
+          { name: "Living Room Interior Design", url: "/living-room-interior-design-jharsuguda" },
         ]}
       />
 
@@ -63,7 +65,7 @@ export default function LivingRoomInteriorPage() {
           <div className="lg:col-span-7 relative h-[45dvh] sm:h-[65dvh] w-full overflow-hidden bg-zinc-100 border border-zinc-200">
             <Image
               src="/images/living room/living_room (1).webp"
-              alt="Living Room Interior Design in Sambalpur by Interiocore"
+              alt="Living Room Interior Design in Jharsuguda by Interiocore"
               fill
               priority
               decoding="async"
@@ -79,7 +81,7 @@ export default function LivingRoomInteriorPage() {
                 Architectural Statement Spaces
               </span>
               <h1 className="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-foreground leading-[1.1]">
-                Living Room Interior Design in Sambalpur
+                Living Room Interior Design in Jharsuguda
               </h1>
             </div>
 
@@ -87,10 +89,10 @@ export default function LivingRoomInteriorPage() {
               <p>
                 Bespoke living room interiors featuring refined materials, custom furnishings, and sophisticated details that create a warm, inviting atmosphere. Explore how our{" "}
                 <Link
-                  href="/interior-design-sambalpur"
+                  href="/interior-designer-in-jharsuguda/"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-300 font-medium"
                 >
-                  interior design services in Sambalpur
+                  interior design services in Jharsuguda
                 </Link>{" "}
                 can bring harmony to your entire living space.
               </p>
@@ -98,7 +100,7 @@ export default function LivingRoomInteriorPage() {
               {/* TODO: Human Review Needed */}
               <p className="bg-amber-50/50 p-4 border-l-2 border-amber-400 text-sm text-zinc-700">
                 {/* TODO: Human Review Needed */}
-                We design sophisticated living rooms that make a striking first impression for guests in Sambalpur. From marble-finish accent panelling and CNC wood partition dividers to perimeter LED ceiling details and custom TV entertainment walls, every element is curated for grand living.
+                We design sophisticated living rooms that make a striking first impression for guests in Jharsuguda. From marble-finish accent panelling and CNC wood partition dividers to perimeter LED ceiling details and custom TV entertainment walls, every element is curated for grand living.
               </p>
             </div>
 
@@ -108,7 +110,7 @@ export default function LivingRoomInteriorPage() {
 
             <div className="pt-2 flex flex-wrap gap-4">
               <a
-                href="https://wa.me/919776991699?text=Hi%2C%20I%27m%20interested%20in%20Living%20Room%20Interior%20design%20in%20Sambalpur."
+                href="https://wa.me/919776991699?text=Hi%2C%20I%27m%20interested%20in%20Living%20Room%20Interior%20design%20in%20Jharsuguda."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-brand-accent text-white hover:bg-brand-accent-hover transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center gap-2 cursor-pointer"
@@ -173,7 +175,7 @@ export default function LivingRoomInteriorPage() {
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Link
-              href="/tv-unit-design-sambalpur"
+              href="/tv-unit-design-jharsuguda"
               className="p-6 bg-zinc-50 border border-zinc-200 hover:border-brand-accent transition-all group flex items-center justify-between"
             >
               <div>
@@ -188,7 +190,7 @@ export default function LivingRoomInteriorPage() {
             </Link>
 
             <Link
-              href="/full-home-interior-sambalpur"
+              href="/full-home-interior-jharsuguda"
               className="p-6 bg-zinc-50 border border-zinc-200 hover:border-brand-accent transition-all group flex items-center justify-between"
             >
               <div>
@@ -196,7 +198,7 @@ export default function LivingRoomInteriorPage() {
                   Full Home Interior Design
                 </h3>
                 <p className="text-xs text-zinc-500 font-light mt-1">
-                  Complete turnkey home design & execution in Sambalpur.
+                  Complete turnkey home design & execution in Jharsuguda.
                 </p>
               </div>
               <ArrowRight className="w-5 h-5 text-zinc-400 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
@@ -210,7 +212,7 @@ export default function LivingRoomInteriorPage() {
             Transform Your Living Space with Interiocore
           </h2>
           <p className="text-zinc-400 text-sm max-w-xl font-light">
-            Schedule a free site visit in Sambalpur to discuss living room themes, textures, and 3D visual renders.
+            Schedule a free site visit in Jharsuguda to discuss living room themes, textures, and 3D visual renders.
           </p>
           <Link
             href="/contact"
