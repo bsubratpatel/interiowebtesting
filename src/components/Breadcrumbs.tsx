@@ -12,7 +12,7 @@ interface BreadcrumbsProps {
 }
 
 export default function Breadcrumbs({ items }: BreadcrumbsProps) {
-  const baseUrl = "https://interiocore.com";
+  const baseUrl = "https://mymodularkitchen.space";
 
   const schemaItems = [
     {

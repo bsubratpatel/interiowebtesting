@@ -68,7 +68,7 @@ export async function GET() {
           categoryPrefix = variations[idx % variations.length];
         }
 
-        const title = `${categoryPrefix} in Jharsuguda by Interiocore`;
+        const title = `${categoryPrefix} in Sambalpur by Interiocore`;
 
         return {
           id: `${key}-${idx}`,

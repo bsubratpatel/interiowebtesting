@@ -9,17 +9,45 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: true,
       },
-    ];
-  },
-  async rewrites() {
-    return [
       {
-        source: "/interior-designers-in-jharsuguda",
-        destination: "/interior-designer-in-jharsuguda",
+        source: "/interior-designer-in-jharsuguda",
+        destination: "/interior-design-sambalpur",
+        permanent: true,
       },
       {
-        source: "/interior-designers-in-jharsuguda/",
-        destination: "/interior-designer-in-jharsuguda",
+        source: "/interior-designers-in-jharsuguda",
+        destination: "/interior-design-sambalpur",
+        permanent: true,
+      },
+      {
+        source: "/modular-kitchen-design-jharsuguda",
+        destination: "/modular-kitchen-design-sambalpur",
+        permanent: true,
+      },
+      {
+        source: "/wardrobe-design-jharsuguda",
+        destination: "/wardrobe-design-sambalpur",
+        permanent: true,
+      },
+      {
+        source: "/tv-unit-design-jharsuguda",
+        destination: "/tv-unit-design-sambalpur",
+        permanent: true,
+      },
+      {
+        source: "/bedroom-interior-design-jharsuguda",
+        destination: "/bedroom-interior-design-sambalpur",
+        permanent: true,
+      },
+      {
+        source: "/living-room-interior-design-jharsuguda",
+        destination: "/living-room-interior-design-sambalpur",
+        permanent: true,
+      },
+      {
+        source: "/full-home-interior-jharsuguda",
+        destination: "/full-home-interior-sambalpur",
+        permanent: true,
       },
     ];
   },

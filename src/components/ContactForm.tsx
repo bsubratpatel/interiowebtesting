@@ -406,7 +406,7 @@ export default function ContactForm({
             aria-required="true"
             aria-invalid={Boolean(errors.city)}
             aria-describedby={errors.city ? "city-error" : undefined}
-            placeholder="e.g. Jharsuguda"
+            placeholder="e.g. Sambalpur"
             value={formData.city}
             onFocus={handleStartInteraction}
             onChange={handleChange}

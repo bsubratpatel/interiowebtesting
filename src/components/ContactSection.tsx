@@ -20,11 +20,11 @@ export default function ContactSection() {
             <div>
               <h3 className="text-sm font-bold text-zinc-500 uppercase tracking-[0.2em] mb-6 block">Studio Location</h3>
               <p className="text-2xl font-bold uppercase tracking-tight text-foreground leading-snug">
-                Jharsuguda, Odisha, India
+                Sambalpur, Odisha, India
               </p>
               <div className="mt-4 flex gap-4">
                 <a
-                  href="https://maps.google.com/?q=Jharsuguda,Odisha,India"
+                  href="https://maps.google.com/?q=Sambalpur,Odisha,India"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-0 text-brand-secondary font-bold tracking-[0.1em] uppercase flex items-center gap-2 hover:no-underline hover:text-brand-accent transition-all active:scale-[0.98] outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 text-sm h-auto bg-transparent py-0 border-none cursor-pointer"

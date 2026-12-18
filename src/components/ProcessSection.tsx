@@ -3,12 +3,12 @@ import { ArrowRight } from "lucide-react";
 
 export default function ProcessSection() {
   const steps = [
-    { num: "01", title: "Consultation", desc: "Design brief, layout discussion, and budget benchmarks.", timeline: "~1–2 days" },
-    { num: "02", title: "Measurement", desc: "Precision laser readings of site dimensions.", timeline: "~1 day" },
-    { num: "03", title: "3D Layout", desc: "Bespoke realistic 3D designs for virtual sign-off.", timeline: "~5–7 days" },
-    { num: "04", title: "Manufacturing", desc: "Computerized factory production for absolute precision.", timeline: "~20–25 days" },
-    { num: "05", title: "Installation", desc: "Certified assembly and final calibration on site.", timeline: "~3–5 days" },
-    { num: "06", title: "Handover", desc: "Multi-point checks and structural warranty issuance.", timeline: "~1 day" },
+    { num: "01", title: "Consultation", desc: "Share your kitchen space, cooking workflow, and budget to plan the right layout and materials.", timeline: "~1–2 days" },
+    { num: "02", title: "Site Measurement", desc: "Precision laser measurements of walls, plumbing points, and electrical outlets in your Sambalpur home.", timeline: "~1 day" },
+    { num: "03", title: "3D Kitchen Design", desc: "Realistic 3D kitchen visualisations showing cabinets, finishes, appliances, and storage before production.", timeline: "~5–7 days" },
+    { num: "04", title: "Factory Manufacturing", desc: "Automated factory cutting, edge banding, and pre-fitting for exact dimensional accuracy.", timeline: "~20–25 days" },
+    { num: "05", title: "Site Installation", desc: "Clean, fast assembly of modular units, hardware calibration, and countertop alignment.", timeline: "~3–5 days" },
+    { num: "06", title: "Final Handover", desc: "Multi-point quality inspection and smooth handover ready for everyday cooking.", timeline: "~1 day" },
   ];
 
   return (
@@ -19,7 +19,7 @@ export default function ProcessSection() {
         <div className="mb-24">
           <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] mb-4 block">Method</span>
           <h2 className="text-4xl sm:text-6xl font-extrabold uppercase tracking-tighter text-foreground leading-[1]">
-            Our Process
+            Our 3D Design to Installation Process
           </h2>
         </div>
 

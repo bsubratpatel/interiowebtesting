@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Review the Terms & Conditions governing the use of Interiocore website, interior design consultation services, quotation estimates, and intellectual property rights.",
   alternates: {
-    canonical: "https://interiocore.com/terms-and-conditions",
+    canonical: "https://mymodularkitchen.space/terms-and-conditions",
   },
   openGraph: {
     title: "Terms & Conditions | Interiocore",
     description:
       "Review the Terms & Conditions governing the use of Interiocore website and services.",
-    url: "https://interiocore.com/terms-and-conditions",
+    url: "https://mymodularkitchen.space/terms-and-conditions",
     siteName: "Interiocore",
     type: "website",
   },
@@ -62,7 +62,7 @@ export default function TermsAndConditionsPage() {
               1. Acceptance of Terms
             </h2>
             <p>
-              By browsing or accessing the Interiocore website (<Link href="/" className="text-brand-accent underline">https://interiocore.com</Link>) or engaging our interior design studio for services, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, please do not use our website or services.
+              By browsing or accessing the Interiocore website (<Link href="/" className="text-brand-accent underline">https://mymodularkitchen.space</Link>) or engaging our interior design studio for services, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, please do not use our website or services.
             </p>
           </section>
 
@@ -72,7 +72,7 @@ export default function TermsAndConditionsPage() {
               2. Scope of Services
             </h2>
             <p>
-              Interiocore provides bespoke interior design solutions, modular kitchen design and manufacturing, luxury wardrobe installations, TV units, bedroom aesthetics, living room layouts, and full home interior consultations in Jharsuguda, Odisha, and surrounding regions.
+              Interiocore provides bespoke interior design solutions, modular kitchen design and manufacturing, luxury wardrobe installations, TV units, bedroom aesthetics, living room layouts, and full home interior consultations in Sambalpur, Odisha.
             </p>
             <p>
               Information presented on this website is for informational and promotional purposes. Final project scopes, deliverables, timelines, and payment terms are governed by individual client contracts signed prior to execution.
@@ -129,7 +129,7 @@ export default function TermsAndConditionsPage() {
               7. Governing Law & Jurisdiction
             </h2>
             <p>
-              These Terms and Conditions are governed by and construed in accordance with the laws of India. Any legal disputes or claims arising hereunder shall be subject to the exclusive jurisdiction of the courts in Jharsuguda, Odisha.
+              These Terms and Conditions are governed by and construed in accordance with the laws of India. Any legal disputes or claims arising hereunder shall be subject to the exclusive jurisdiction of the courts in Sambalpur, Odisha.
             </p>
           </section>
 
@@ -145,7 +145,7 @@ export default function TermsAndConditionsPage() {
             <div className="bg-zinc-50 border border-zinc-200 p-6 rounded-none space-y-3 font-normal text-sm">
               <div className="flex items-center gap-3">
                 <MapPin className="w-4 h-4 text-brand-accent" />
-                <span>Interiocore Studio, Jharsuguda, Odisha, 768201, India</span>
+                <span>Interiocore Studio, Sambalpur, Odisha, 768001, India</span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-brand-accent" />

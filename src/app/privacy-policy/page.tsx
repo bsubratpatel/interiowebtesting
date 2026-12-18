@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Read the Privacy Policy for Interiocore. Learn how we collect, use, and protect your personal information during interior design consultations and website usage.",
   alternates: {
-    canonical: "https://interiocore.com/privacy-policy",
+    canonical: "https://mymodularkitchen.space/privacy-policy",
   },
   openGraph: {
     title: "Privacy Policy | Interiocore",
     description:
       "Read the Privacy Policy for Interiocore. Learn how we collect, use, and protect your personal information.",
-    url: "https://interiocore.com/privacy-policy",
+    url: "https://mymodularkitchen.space/privacy-policy",
     siteName: "Interiocore",
     type: "website",
   },
@@ -62,7 +62,7 @@ export default function PrivacyPolicyPage() {
               1. Introduction
             </h2>
             <p>
-              Interiocore (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) respects your privacy and is committed to protecting the personal information you share with us. This Privacy Policy governs your use of our website (<Link href="/" className="text-brand-accent underline">https://interiocore.com</Link>) and our interior design consultation services.
+              Interiocore (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) respects your privacy and is committed to protecting the personal information you share with us. This Privacy Policy governs your use of our website (<Link href="/" className="text-brand-accent underline">https://mymodularkitchen.space</Link>) and our interior design consultation services.
             </p>
             <p>
               By accessing our website, inquiring about modular kitchens, wardrobes, living room designs, or scheduling a consultation, you consent to the practices described in this policy.
@@ -145,7 +145,7 @@ export default function PrivacyPolicyPage() {
             <div className="bg-zinc-50 border border-zinc-200 p-6 rounded-none space-y-3 font-normal text-sm">
               <div className="flex items-center gap-3">
                 <MapPin className="w-4 h-4 text-brand-accent" />
-                <span>Interiocore Studio, Jharsuguda, Odisha, 768201, India</span>
+                <span>Interiocore Studio, Sambalpur, Odisha, 768001, India</span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-brand-accent" />

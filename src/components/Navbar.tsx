@@ -17,23 +17,19 @@ const navItems = [
   },
   {
     name: "Services",
-    path: "/modular-kitchen-design-jharsuguda",
+    path: "/modular-kitchen-design-sambalpur",
     submenu: [
-      { name: "Modular Kitchen", path: "/modular-kitchen-design-jharsuguda" },
-      { name: "TV Unit Design", path: "/tv-unit-design-jharsuguda" },
-      { name: "Wardrobe Design", path: "/wardrobe-design-jharsuguda" },
-      { name: "Bedroom Interiors", path: "/bedroom-interior-design-jharsuguda" },
-      { name: "Living Room", path: "/living-room-interior-design-jharsuguda" },
-      { name: "Full Home Interiors", path: "/full-home-interior-jharsuguda" },
+      { name: "Modular Kitchen", path: "/modular-kitchen-design-sambalpur" },
+      { name: "TV Unit Design", path: "/tv-unit-design-sambalpur" },
+      { name: "Wardrobe Design", path: "/wardrobe-design-sambalpur" },
+      { name: "Bedroom Interiors", path: "/bedroom-interior-design-sambalpur" },
+      { name: "Living Room", path: "/living-room-interior-design-sambalpur" },
+      { name: "Full Home Interiors", path: "/full-home-interior-sambalpur" },
     ],
   },
   {
-    name: "Cities",
-    path: "/interior-designer-in-jharsuguda/",
-    submenu: [
-      { name: "Jharsuguda", path: "/interior-designer-in-jharsuguda/" },
-      { name: "Sambalpur", path: "/interior-design-sambalpur" },
-    ],
+    name: "Sambalpur",
+    path: "/interior-design-sambalpur",
   },
   {
     name: "Design Gallery",

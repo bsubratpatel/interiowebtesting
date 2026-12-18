@@ -6,11 +6,11 @@ import { Phone, ArrowRight } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Full Home Interior Design in Jharsuguda | Interiocore",
+  title: "Full Home Interior Design in Sambalpur | Interiocore",
   description:
-    "Looking for interior design in Jharsuguda? Interiocore designs modular kitchens, wardrobes, living rooms, and complete home interiors. Book a free consultation.",
+    "Looking for interior design in Sambalpur? Interiocore designs modular kitchens, wardrobes, living rooms, and complete home interiors. Book a free consultation.",
   alternates: {
-    canonical: "https://interiocore.com/full-home-interior-jharsuguda",
+    canonical: "https://mymodularkitchen.space/full-home-interior-sambalpur",
   },
 };
 
@@ -18,21 +18,19 @@ export default function FullHomeInteriorPage() {
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Full Home Interior Design in Jharsuguda",
+    name: "Full Home Interior Design in Sambalpur",
     serviceType: "Interior Design",
     provider: {
-      "@type": "LocalBusiness",
+      "@type": "Organization",
       name: "Interiocore",
       telephone: "+919776991699",
-      url: "https://interiocore.com",
+      url: "https://mymodularkitchen.space",
     },
     areaServed: [
-      { "@type": "City", name: "Jharsuguda" },
-      { "@type": "City", name: "Brajarajnagar" },
       { "@type": "City", name: "Sambalpur" },
     ],
     description:
-      "Full home interior design in Jharsuguda. Design and execution for modular kitchens, wardrobes, living rooms, and bedrooms.",
+      "Full home interior design in Sambalpur. Design and execution for modular kitchens, wardrobes, living rooms, and bedrooms.",
   };
 
   return (
@@ -47,7 +45,7 @@ export default function FullHomeInteriorPage() {
       <Breadcrumbs
         items={[
           { name: "Services", url: "/#services" },
-          { name: "Full Home Interior Design", url: "/full-home-interior-jharsuguda" },
+          { name: "Full Home Interior Design", url: "/full-home-interior-sambalpur" },
         ]}
       />
 
@@ -58,7 +56,7 @@ export default function FullHomeInteriorPage() {
           <div className="lg:col-span-7 relative h-[45dvh] sm:h-[65dvh] w-full overflow-hidden bg-zinc-100 border border-zinc-200">
             <Image
               src="/images/kitchen renders/kitchen (10).webp"
-              alt="Modern open modular kitchen and interior design in Jharsuguda"
+              alt="Modern open modular kitchen and interior design in Sambalpur"
               fill
               priority
               decoding="async"
@@ -71,10 +69,10 @@ export default function FullHomeInteriorPage() {
           <div className="lg:col-span-5 space-y-6">
             <div>
               <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] block mb-2">
-                FULL HOME INTERIOR DESIGN IN JHARSUGUDA
+                FULL HOME INTERIOR DESIGN IN Sambalpur
               </span>
               <h1 className="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-foreground leading-[1.1]">
-                Full Home Interior Design in Jharsuguda
+                Full Home Interior Design in Sambalpur
               </h1>
             </div>
 
@@ -82,28 +80,28 @@ export default function FullHomeInteriorPage() {
               <p>
                 Design your entire home with Interiocore. From{" "}
                 <Link
-                  href="/modular-kitchen-design-jharsuguda"
+                  href="/modular-kitchen-design-sambalpur"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors"
                 >
                   modular kitchens
                 </Link>{" "}
                 and{" "}
                 <Link
-                  href="/wardrobe-design-jharsuguda"
+                  href="/wardrobe-design-sambalpur"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors"
                 >
                   wardrobes
                 </Link>{" "}
                 to{" "}
                 <Link
-                  href="/living-room-interior-design-jharsuguda"
+                  href="/living-room-interior-design-sambalpur"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors"
                 >
                   living rooms
                 </Link>{" "}
                 and{" "}
                 <Link
-                  href="/bedroom-interior-design-jharsuguda"
+                  href="/bedroom-interior-design-sambalpur"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-300 hover:decoration-brand-accent transition-colors"
                 >
                   bedrooms
@@ -114,12 +112,12 @@ export default function FullHomeInteriorPage() {
               <p className="bg-amber-50/50 p-4 border-l-2 border-amber-400 text-sm text-zinc-700">
                 We help design and complete your home interiors, from the first design to the final installation. As dedicated{" "}
                 <Link
-                  href="/interior-designer-in-jharsuguda/"
+                  href="/interior-design-sambalpur"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-400 font-semibold"
                 >
-                  interior designers in Jharsuguda
+                  interior designers in Sambalpur
                 </Link>
-                , we provide personalized guidance with layouts, materials, furniture, and lighting planned specifically for your space. From our Jharsuguda studio and in-house manufacturing unit, we also welcome{" "}
+                , we provide personalized guidance with layouts, materials, furniture, and lighting planned specifically for your space. From our Sambalpur studio and in-house manufacturing unit, we also welcome{" "}
                 <Link
                   href="/interior-design-sambalpur"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-400 font-semibold"
@@ -132,7 +130,7 @@ export default function FullHomeInteriorPage() {
 
             <div className="pt-2 flex flex-wrap gap-4">
               <a
-                href="https://wa.me/919776991699?text=Hi%2C%20I%27m%20interested%20in%20Full%20Home%20Interior%20design%20in%20Jharsuguda."
+                href="https://wa.me/919776991699?text=Hi%2C%20I%27m%20interested%20in%20Full%20Home%20Interior%20design%20in%20Sambalpur."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-brand-accent text-white hover:bg-brand-accent-hover transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center gap-2 cursor-pointer"
@@ -157,7 +155,7 @@ export default function FullHomeInteriorPage() {
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Link
-              href="/modular-kitchen-design-jharsuguda"
+              href="/modular-kitchen-design-sambalpur"
               className="p-6 bg-zinc-50 border border-zinc-200 hover:border-brand-accent transition-all group flex items-center justify-between"
             >
               <div>
@@ -172,7 +170,7 @@ export default function FullHomeInteriorPage() {
             </Link>
 
             <Link
-              href="/living-room-interior-design-jharsuguda"
+              href="/living-room-interior-design-sambalpur"
               className="p-6 bg-zinc-50 border border-zinc-200 hover:border-brand-accent transition-all group flex items-center justify-between"
             >
               <div>
@@ -190,21 +188,21 @@ export default function FullHomeInteriorPage() {
           <div className="mt-6 flex flex-wrap items-center gap-2 text-xs text-zinc-500 font-light">
             <span>Also explore:</span>
             <Link
-              href="/wardrobe-design-jharsuguda"
+              href="/wardrobe-design-sambalpur"
               className="text-zinc-700 hover:text-brand-accent underline underline-offset-2 transition-colors"
             >
               Wardrobe Design
             </Link>
             <span>•</span>
             <Link
-              href="/tv-unit-design-jharsuguda"
+              href="/tv-unit-design-sambalpur"
               className="text-zinc-700 hover:text-brand-accent underline underline-offset-2 transition-colors"
             >
               TV Unit Design
             </Link>
             <span>•</span>
             <Link
-              href="/bedroom-interior-design-jharsuguda"
+              href="/bedroom-interior-design-sambalpur"
               className="text-zinc-700 hover:text-brand-accent underline underline-offset-2 transition-colors"
             >
               Bedroom Interior Design
@@ -218,7 +216,7 @@ export default function FullHomeInteriorPage() {
             Let's Plan Your Dream Home
           </h2>
           <p className="text-zinc-400 text-sm max-w-xl font-light">
-            Tell us about your home and what you have in mind. Our team will help you explore design ideas, materials, and the next steps for your project in Jharsuguda.
+            Tell us about your home and what you have in mind. Our team will help you explore design ideas, materials, and the next steps for your project in Sambalpur.
           </p>
           <Link
             href="/contact"

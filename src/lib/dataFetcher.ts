@@ -68,7 +68,7 @@ export function getGalleryData(): Record<string, { id: string; src: string; titl
           categoryPrefix = variations[idx % variations.length];
         }
 
-        const title = `${categoryPrefix} in Jharsuguda by Interiocore`;
+        const title = `${categoryPrefix} in Sambalpur by Interiocore`;
 
         return {
           id: `${key}-${idx}`,

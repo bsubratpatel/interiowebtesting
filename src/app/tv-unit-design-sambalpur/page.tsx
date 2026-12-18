@@ -6,11 +6,11 @@ import { Phone, CheckCircle2, ArrowRight } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 
 export const metadata: Metadata = {
-  title: "Custom TV Unit & Wall Console Design in Jharsuguda | Interiocore",
+  title: "Custom TV Unit & Wall Console Design in Sambalpur | Interiocore",
   description:
-    "Bespoke entertainment wall consoles, TV panel designs, marble & fluted panel backdrops in Jharsuguda. Contact Interiocore for custom living room consoles.",
+    "Bespoke entertainment wall consoles, TV panel designs, marble & fluted panel backdrops in Sambalpur. Contact Interiocore for custom living room consoles.",
   alternates: {
-    canonical: "https://interiocore.com/tv-unit-design-jharsuguda",
+    canonical: "https://mymodularkitchen.space/tv-unit-design-sambalpur",
   },
 };
 
@@ -18,17 +18,15 @@ export default function TVUnitDesignPage() {
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "TV Unit Design Jharsuguda",
+    "name": "TV Unit Design Sambalpur",
     "serviceType": "Interior Design / Custom Furniture",
     "provider": {
-      "@type": "LocalBusiness",
+      "@type": "Organization",
       "name": "Interiocore",
       "telephone": "+919776991699",
-      "url": "https://interiocore.com",
+      "url": "https://mymodularkitchen.space",
     },
     "areaServed": [
-      { "@type": "City", "name": "Jharsuguda" },
-      { "@type": "City", "name": "Brajarajnagar" },
       { "@type": "City", "name": "Sambalpur" },
     ],
     "description":
@@ -54,7 +52,7 @@ export default function TVUnitDesignPage() {
       <Breadcrumbs
         items={[
           { name: "Services", url: "/#services" },
-          { name: "TV Unit Design", url: "/tv-unit-design-jharsuguda" },
+          { name: "TV Unit Design", url: "/tv-unit-design-sambalpur" },
         ]}
       />
 
@@ -65,7 +63,7 @@ export default function TVUnitDesignPage() {
           <div className="lg:col-span-7 relative h-[45dvh] sm:h-[65dvh] w-full overflow-hidden bg-zinc-100 border border-zinc-200">
             <Image
               src="/images/tv unit/tv unit (1).webp"
-              alt="Custom TV Unit Design in Jharsuguda by Interiocore"
+              alt="Custom TV Unit Design in Sambalpur by Interiocore"
               fill
               priority
               decoding="async"
@@ -81,7 +79,7 @@ export default function TVUnitDesignPage() {
                 Seamless Entertainment Consoles
               </span>
               <h1 className="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-foreground leading-[1.1]">
-                TV Unit Design in Jharsuguda
+                TV Unit Design in Sambalpur
               </h1>
             </div>
 
@@ -89,10 +87,10 @@ export default function TVUnitDesignPage() {
               <p>
                 Bespoke entertainment units crafted with premium materials, ambient lighting, and smart storage to complement contemporary interiors by our{" "}
                 <Link
-                  href="/interior-designer-in-jharsuguda/"
+                  href="/interior-design-sambalpur"
                   className="text-foreground hover:text-brand-accent underline decoration-zinc-300 font-medium"
                 >
-                  interior designers in Jharsuguda
+                  interior designers in Sambalpur
                 </Link>
                 .
               </p>
@@ -100,7 +98,7 @@ export default function TVUnitDesignPage() {
               {/* TODO: Human Review Needed */}
               <p className="bg-amber-50/50 p-4 border-l-2 border-amber-400 text-sm text-zinc-700">
                 {/* TODO: Human Review Needed */}
-                Our TV wall units transform standard media rooms into architectural centerpieces in Jharsuguda homes. We blend charcoal acoustic louvers, Italian marble-laminate feature backdrops, hidden wire chase channels, and push-to-open soundbar drawers to deliver clutter-free elegance.
+                Our TV wall units transform standard media rooms into architectural centerpieces in Sambalpur homes. We blend charcoal acoustic louvers, Italian marble-laminate feature backdrops, hidden wire chase channels, and push-to-open soundbar drawers to deliver clutter-free elegance.
               </p>
             </div>
 
@@ -110,7 +108,7 @@ export default function TVUnitDesignPage() {
 
             <div className="pt-2 flex flex-wrap gap-4">
               <a
-                href="https://wa.me/919776991699?text=Hi%2C%20I%27m%20interested%20in%20a%20TV%20Unit%20design%20in%20Jharsuguda."
+                href="https://wa.me/919776991699?text=Hi%2C%20I%27m%20interested%20in%20a%20TV%20Unit%20design%20in%20Sambalpur."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-brand-accent text-white hover:bg-brand-accent-hover transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center gap-2 cursor-pointer"
@@ -175,7 +173,7 @@ export default function TVUnitDesignPage() {
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <Link
-              href="/living-room-interior-design-jharsuguda"
+              href="/living-room-interior-design-sambalpur"
               className="p-6 bg-zinc-50 border border-zinc-200 hover:border-brand-accent transition-all group flex items-center justify-between"
             >
               <div>
@@ -190,7 +188,7 @@ export default function TVUnitDesignPage() {
             </Link>
 
             <Link
-              href="/modular-kitchen-design-jharsuguda"
+              href="/modular-kitchen-design-sambalpur"
               className="p-6 bg-zinc-50 border border-zinc-200 hover:border-brand-accent transition-all group flex items-center justify-between"
             >
               <div>
@@ -212,7 +210,7 @@ export default function TVUnitDesignPage() {
             Upgrade Your Living Room TV Wall Console
           </h2>
           <p className="text-zinc-400 text-sm max-w-xl font-light">
-            Contact Interiocore in Jharsuguda to schedule a site measurement and 3D TV console consultation.
+            Contact Interiocore in Sambalpur to schedule a site measurement and 3D TV console consultation.
           </p>
           <Link
             href="/contact"

@@ -8,10 +8,10 @@ export default function ServicesPreview() {
     {
       title: "Modular Kitchen Design",
       subtitle: "The Heart of Your Home",
-      desc: "Beautiful, practical and made for everyday living. We design modular kitchens in Jharsuguda with smart storage, practical layouts and finishes that suit your home and lifestyle.",
+      desc: "Factory-made modular kitchens tailored for Sambalpur homes with custom layouts (L-shaped, U-shaped, parallel), 3D kitchen design, and precision installation.",
       image: "/images/kitchen renders/kitchen (3).webp",
       price: "Starting ₹1.5 lakh onwards",
-      url: "/modular-kitchen-design-jharsuguda",
+      url: "/modular-kitchen-design-sambalpur",
     },
     {
       title: "TV Unit Design",
@@ -19,7 +19,7 @@ export default function ServicesPreview() {
       desc: "Bespoke entertainment wall consoles with hidden cable channels, acoustic backing panels, and integrated ambient LED glow.",
       image: "/images/tv unit/tv unit (1).webp",
       price: "Starting ₹45,000 onwards",
-      url: "/tv-unit-design-jharsuguda",
+      url: "/tv-unit-design-sambalpur",
     },
     {
       title: "Wardrobe Design",
@@ -27,7 +27,7 @@ export default function ServicesPreview() {
       desc: "Ergonomic floor-to-ceiling wardrobes featuring glass tint shutters, soft-close drawers, and anti-warp structure.",
       image: "/images/wardrobe/wardrobe (1).webp",
       price: "Starting ₹1.2 lakh onwards",
-      url: "/wardrobe-design-jharsuguda",
+      url: "/wardrobe-design-sambalpur",
     },
     {
       title: "Bedroom Interior Design",
@@ -35,7 +35,7 @@ export default function ServicesPreview() {
       desc: "Custom upholstered headboard walls, integrated floating side tables, and cohesive dressing suites engineered for peaceful comfort.",
       image: "/images/wardrobe/wardrobe (3).webp",
       price: "Starting ₹1.8 lakh onwards",
-      url: "/bedroom-interior-design-jharsuguda",
+      url: "/bedroom-interior-design-sambalpur",
     },
     {
       title: "Living Room Interior Design",
@@ -43,7 +43,7 @@ export default function ServicesPreview() {
       desc: "Refined formal living spaces with custom accent walls, luxury ceiling designs, and harmonious color balances.",
       image: "/images/living room/living_room (1).webp",
       price: "Starting ₹2 lakh onwards",
-      url: "/living-room-interior-design-jharsuguda",
+      url: "/living-room-interior-design-sambalpur",
     },
     {
       title: "Full Home Interior Design",
@@ -51,7 +51,7 @@ export default function ServicesPreview() {
       desc: "End-to-end interior planning and execution from 3D conceptualization to factory fabrication and 30-45 day site handover.",
       image: "/images/kitchen renders/kitchen (10).webp",
       price: "Starting ₹8 lakh onwards",
-      url: "/full-home-interior-jharsuguda",
+      url: "/full-home-interior-sambalpur",
     },
   ];
 
@@ -65,11 +65,11 @@ export default function ServicesPreview() {
               Expertise & Services
             </span>
             <h2 className="text-4xl sm:text-6xl font-extrabold uppercase tracking-tighter text-foreground leading-[1]">
-              Interior Design Services in Jharsuguda
+              Modular Kitchen &amp; Interior Services
             </h2>
           </div>
           <p className="text-zinc-500 font-light text-base max-w-md">
-            Explore our specialized interior design offerings designed for modern residential spaces across Jharsuguda, Odisha.
+            Customised modular kitchens, 3D design planning, factory manufacturing, and turnkey installation for homes in Sambalpur, Odisha.
           </p>
         </div>
 
@@ -85,7 +85,7 @@ export default function ServicesPreview() {
                 <div className="relative h-64 w-full overflow-hidden bg-zinc-100">
                   <Image
                     src={service.image}
-                    alt={`${service.title} Jharsuguda`}
+                    alt={`${service.title} in Sambalpur`}
                     fill
                     loading="lazy"
                     decoding="async"
@@ -132,7 +132,7 @@ export default function ServicesPreview() {
               Need a Custom Interior Consultation?
             </h3>
             <p className="text-zinc-500 text-sm font-light">
-              Speak with our senior design team in Jharsuguda to plan your layout and budget.
+              Speak with our design team to plan your custom kitchen layout, 3D design, and budget.
             </p>
           </div>
           <Link
@@ -140,7 +140,7 @@ export default function ServicesPreview() {
             className="bg-brand-accent text-white hover:bg-brand-accent-hover transition-colors px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 shrink-0 w-full sm:w-auto"
           >
             <Phone className="w-4 h-4" />
-            Book Free Consultation
+            Get Free Kitchen Design
           </Link>
         </div>
       </div>

@@ -104,11 +104,42 @@ export default function MaterialsSection({ initialData }: { initialData?: Record
     <section id="materials" className="py-16 sm:py-24 lg:py-32 bg-zinc-50/60 border-b border-zinc-200/50">
       <div className="max-w-[1600px] mx-auto px-6 lg:px-12">
         {/* Section Header */}
-        <div className="mb-20">
-          <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] mb-4 block">Element Library</span>
+        <div className="mb-12">
+          <span className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] mb-4 block">Kitchen Customisation</span>
           <h2 className="text-5xl sm:text-7xl font-extrabold uppercase tracking-tighter text-foreground leading-[1]">
-            Material Palette
+            Kitchen &amp; Interior Material Palette
           </h2>
+          <p className="text-zinc-600 text-base font-light leading-relaxed max-w-2xl mt-4">
+            Every modular kitchen is customised around how you cook and store—combining durable core boards, easy-clean finishes, and ergonomic space planning.
+          </p>
+        </div>
+
+        {/* Customisation Pillars */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+          <div className="bg-white border border-zinc-200/80 p-6 space-y-2">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-foreground">Smart Storage</h3>
+            <p className="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed">
+              Tall pantry units, corner carousels, cutlery organisers, and deep soft-close tandem drawers.
+            </p>
+          </div>
+          <div className="bg-white border border-zinc-200/80 p-6 space-y-2">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-foreground">Shutter Finishes</h3>
+            <p className="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed">
+              High-gloss acrylic, matte or textured laminates, PU lacquer, and fluted glass profiles.
+            </p>
+          </div>
+          <div className="bg-white border border-zinc-200/80 p-6 space-y-2">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-foreground">Durable Materials</h3>
+            <p className="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed">
+              Moisture-resistant BWP marine ply and HDHMR boards paired with quartz countertops and German hardware.
+            </p>
+          </div>
+          <div className="bg-white border border-zinc-200/80 p-6 space-y-2">
+            <h3 className="text-sm font-bold uppercase tracking-wider text-foreground">Space Planning</h3>
+            <p className="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed">
+              Ergonomic work-triangle placement for stove, sink, and refrigerator so movement feels effortless.
+            </p>
+          </div>
         </div>
 
         {/* Pinterest/Masonry Style Responsive Grid */}

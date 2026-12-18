@@ -48,32 +48,32 @@ export default function Footer() {
           <h3 className="text-foreground text-xs font-bold uppercase tracking-widest mb-6">Our Services</h3>
           <ul className="space-y-3 text-sm font-light">
             <li>
-              <Link href="/modular-kitchen-design-jharsuguda" className="hover:text-brand-accent transition-colors">
+              <Link href="/modular-kitchen-design-sambalpur" className="hover:text-brand-accent transition-colors">
                 Modular Kitchen Designs
               </Link>
             </li>
             <li>
-              <Link href="/wardrobe-design-jharsuguda" className="hover:text-brand-accent transition-colors">
+              <Link href="/wardrobe-design-sambalpur" className="hover:text-brand-accent transition-colors">
                 Luxury Wardrobe Designs
               </Link>
             </li>
             <li>
-              <Link href="/tv-unit-design-jharsuguda" className="hover:text-brand-accent transition-colors">
+              <Link href="/tv-unit-design-sambalpur" className="hover:text-brand-accent transition-colors">
                 Premium TV Units
               </Link>
             </li>
             <li>
-              <Link href="/bedroom-interior-design-jharsuguda" className="hover:text-brand-accent transition-colors">
+              <Link href="/bedroom-interior-design-sambalpur" className="hover:text-brand-accent transition-colors">
                 Bedroom Interiors
               </Link>
             </li>
             <li>
-              <Link href="/living-room-interior-design-jharsuguda" className="hover:text-brand-accent transition-colors">
+              <Link href="/living-room-interior-design-sambalpur" className="hover:text-brand-accent transition-colors">
                 Living Room Interiors
               </Link>
             </li>
             <li>
-              <Link href="/full-home-interior-jharsuguda" className="hover:text-brand-accent transition-colors">
+              <Link href="/full-home-interior-sambalpur" className="hover:text-brand-accent transition-colors">
                 Full Home Interiors
               </Link>
             </li>
@@ -124,7 +124,7 @@ export default function Footer() {
             <li className="flex items-start gap-3">
               <MapPin className="h-5 w-5 text-brand-accent shrink-0 mt-0.5" />
               <span className="leading-relaxed">
-                Jharsuguda, Odisha, India
+                Sambalpur, Odisha, India
               </span>
             </li>
             <li className="flex items-center gap-3">
@@ -143,19 +143,12 @@ export default function Footer() {
           <p className="mt-4 text-xs font-light text-zinc-500 leading-relaxed">
             Interiocore —{" "}
             <Link
-              href="/interior-designer-in-jharsuguda/"
-              className="text-zinc-500 hover:text-brand-accent underline underline-offset-2 transition-colors"
-            >
-              Interior Designer in Jharsuguda
-            </Link>
-            , Odisha, serving Jharsuguda, Brajarajnagar &amp;{" "}
-            <Link
               href="/interior-design-sambalpur"
               className="text-zinc-500 hover:text-brand-accent underline underline-offset-2 transition-colors"
             >
-              Sambalpur
+              Modular Kitchen &amp; Interior Designer in Sambalpur
             </Link>
-            .
+            , Odisha.
           </p>
         </div>
       </div>

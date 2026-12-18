@@ -4,7 +4,7 @@ export default function TestimonialsSection() {
   const reviews = [
     {
       name: "Rakesh Agrawal",
-      location: "Jharsuguda",
+      location: "Odisha",
       project: "Modular Kitchen",
       text: "The kitchen turned out exactly how we wanted. The quality, finishing, and overall experience were excellent. We are very happy with our new home.",
     },

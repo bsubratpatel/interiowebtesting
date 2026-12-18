@@ -7,11 +7,11 @@ import ContactForm from "@/components/ContactForm";
 import ContactActionButtons from "@/components/ContactActionButtons";
 
 export const metadata: Metadata = {
-  title: "Contact InterioCore | Interior Design Studio in Jharsuguda",
+  title: "Contact InterioCore | Modular Kitchen & Interior Studio in Sambalpur",
   description:
-    "Contact InterioCore for interior design services in Jharsuguda, Odisha. Get a free consultation for modular kitchens, wardrobes, TV units and complete home interiors.",
+    "Contact InterioCore for modular kitchen and interior design services in Sambalpur, Odisha. Get a free consultation for modular kitchens, wardrobes, TV units and complete home interiors.",
   alternates: {
-    canonical: "https://interiocore.com/contact",
+    canonical: "https://mymodularkitchen.space/contact",
   },
 };
 
@@ -21,21 +21,17 @@ export default function ContactPage() {
     "@type": "HomeAndConstructionBusiness",
     "name": "InterioCore",
     "description":
-      "Contact InterioCore for interior design services in Jharsuguda, Odisha. Get a free consultation for modular kitchens, wardrobes, TV units and complete home interiors.",
+      "Contact InterioCore for modular kitchen and interior design services in Sambalpur, Odisha. Get a free consultation for modular kitchens, wardrobes, TV units and complete home interiors.",
     "telephone": "+919776991699",
-    "url": "https://interiocore.com/contact",
+    "url": "https://mymodularkitchen.space/contact",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Jharsuguda",
+      "addressLocality": "Sambalpur",
       "addressRegion": "Odisha",
       "addressCountry": "IN",
     },
     "areaServed": [
-      "Jharsuguda",
       "Sambalpur",
-      "Rourkela",
-      "Sundargarh",
-      "Bargarh",
     ],
   };
 
@@ -65,7 +61,7 @@ export default function ContactPage() {
               Contact InterioCore
             </h1>
             <p className="text-base sm:text-lg font-semibold text-brand-accent mt-2">
-              Interior Design Studio in Jharsuguda, Odisha
+              Modular Kitchen &amp; Interior Design Studio in Sambalpur, Odisha
             </p>
             <p className="text-zinc-600 font-light text-base sm:text-lg max-w-2xl mt-3 leading-relaxed">
               Tell us what you want to design. Share a few details and our team will get in touch with you.
@@ -80,7 +76,7 @@ export default function ContactPage() {
               
               {/* LEFT: Contact Form (Primary Visual Focus) */}
               <div className="lg:col-span-7">
-                <ContactForm />
+                <ContactForm initialCity="Sambalpur" />
               </div>
 
               {/* RIGHT: Contact Information & Direct Contact Options */}
@@ -125,10 +121,10 @@ export default function ContactPage() {
                       Interior Design Studio
                     </p>
                     <p className="text-xs text-zinc-600 font-normal mt-0.5">
-                      Jharsuguda, Odisha, India
+                      Sambalpur, Odisha, India
                     </p>
                     <a
-                      href="https://maps.google.com/?q=Jharsuguda,Odisha,India"
+                      href="https://maps.google.com/?q=Sambalpur,Odisha,India"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-brand-accent uppercase tracking-wider mt-2.5 hover:underline"
@@ -147,7 +143,7 @@ export default function ContactPage() {
                     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-semibold uppercase tracking-wider">
                       <li>
                         <Link
-                          href="/modular-kitchen-design-jharsuguda"
+                          href="/modular-kitchen-design-sambalpur"
                           className="text-zinc-700 hover:text-brand-accent transition-colors flex items-center gap-2 group"
                         >
                           <span className="w-1.5 h-1.5 bg-brand-accent shrink-0"></span>
@@ -156,7 +152,7 @@ export default function ContactPage() {
                       </li>
                       <li>
                         <Link
-                          href="/wardrobe-design-jharsuguda"
+                          href="/wardrobe-design-sambalpur"
                           className="text-zinc-700 hover:text-brand-accent transition-colors flex items-center gap-2 group"
                         >
                           <span className="w-1.5 h-1.5 bg-brand-accent shrink-0"></span>
@@ -165,7 +161,7 @@ export default function ContactPage() {
                       </li>
                       <li>
                         <Link
-                          href="/tv-unit-design-jharsuguda"
+                          href="/tv-unit-design-sambalpur"
                           className="text-zinc-700 hover:text-brand-accent transition-colors flex items-center gap-2 group"
                         >
                           <span className="w-1.5 h-1.5 bg-brand-accent shrink-0"></span>
@@ -174,7 +170,7 @@ export default function ContactPage() {
                       </li>
                       <li>
                         <Link
-                          href="/full-home-interior-jharsuguda"
+                          href="/full-home-interior-sambalpur"
                           className="text-zinc-700 hover:text-brand-accent transition-colors flex items-center gap-2 group"
                         >
                           <span className="w-1.5 h-1.5 bg-brand-accent shrink-0"></span>
@@ -190,7 +186,7 @@ export default function ContactPage() {
                       ON-SITE SERVICE
                     </h3>
                     <p className="text-sm sm:text-base font-semibold text-foreground tracking-wide">
-                      Jharsuguda · Sambalpur · Rourkela · Sundargarh · Bargarh
+                      Sambalpur, Odisha
                     </p>
                   </div>
                 </div>
