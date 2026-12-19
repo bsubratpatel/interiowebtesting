@@ -127,7 +127,7 @@ export default function ServicesSection() {
                 </p>
               </div>
 
-              <div className="text-black/45 text-[12px] sm:text-[13px] font-light">
+              <div className="text-zinc-500 text-[12px] sm:text-[13px] font-light">
                 {service.price}
               </div>
               
@@ -161,7 +161,7 @@ export default function ServicesSection() {
             href="https://wa.me/919776991699?text=Hi%2C%20I%27d%20like%20a%20free%20consultation%20for%20my%20home%20interior."
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-[#E8621A] hover:bg-[#d65212] text-white transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer w-full max-w-[320px] sm:max-w-xs mt-2"
+            className="bg-brand-accent hover:bg-brand-accent-hover text-white transition-colors rounded-none px-8 h-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer w-full max-w-[320px] sm:max-w-xs mt-2"
           >
             GET FREE CONSULTATION
           </a>

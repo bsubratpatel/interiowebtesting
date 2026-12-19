@@ -32,7 +32,7 @@ export default function ProcessSection() {
             {steps.map((step) => (
               <div key={step.num} className="flex gap-6 md:flex-col md:space-y-6 md:gap-0 relative">
                 {/* Step Number Badge */}
-                <div className="flex-shrink-0 z-10 flex items-center justify-center w-7 h-7 rounded-full bg-[#C4511A]/12 border border-[#C4511A]/35 text-[#C4511A] text-xs font-bold font-sans">
+                <div className="flex-shrink-0 z-10 flex items-center justify-center w-7 h-7 rounded-full bg-brand-accent/10 border border-brand-accent/35 text-brand-accent-hover text-xs font-bold font-sans">
                   {step.num}
                 </div>
 
@@ -45,7 +45,7 @@ export default function ProcessSection() {
                   </p>
                   
                   {/* Step Timeline */}
-                  <div className="text-[11px] sm:text-[12px] text-[#C4511A]/90 font-light">
+                  <div className="text-[11px] sm:text-[12px] text-brand-accent font-light">
                     {step.timeline}
                   </div>
                 </div>
@@ -64,7 +64,7 @@ export default function ProcessSection() {
         {/* Action Block */}
         <div className="border-t border-zinc-200/50 pt-12 flex flex-col items-center justify-center">
           {/* Trust Line */}
-          <div className="text-[12px] sm:text-[13px] font-light text-black/45 text-center mb-3">
+          <div className="text-[12px] sm:text-[13px] font-light text-zinc-500 text-center mb-3">
             Trusted by 45+ homeowners across Odisha
           </div>
 
@@ -73,14 +73,14 @@ export default function ProcessSection() {
             href="https://wa.me/919776991699?text=Hi%2C%20I%27d%20like%20to%20start%20my%20interior%20project%20with%20Interiocore."
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-[#E8621A] hover:bg-[#d65212] text-white transition-colors rounded-none h-14 px-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-3 w-full max-w-[340px] sm:max-w-xs text-center cursor-pointer shadow-sm"
+            className="bg-brand-accent hover:bg-brand-accent-hover text-white transition-colors rounded-none h-14 px-12 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-3 w-full max-w-[340px] sm:max-w-xs text-center cursor-pointer shadow-sm"
           >
             START YOUR PROJECT
             <ArrowRight className="w-4 h-4" />
           </a>
 
           {/* Subtext below button */}
-          <div className="text-[12px] sm:text-[13px] font-light text-black/45 text-center mt-2">
+          <div className="text-[12px] sm:text-[13px] font-light text-zinc-500 text-center mt-2">
             Free consultation. No commitment.
           </div>
         </div>

@@ -59,7 +59,7 @@ export default function AboutSection() {
 
             <Link
               href="/contact"
-              className="hover:bg-brand-secondary hover:text-white transition-all rounded-none px-6 py-3.5 text-brand-secondary font-bold tracking-[0.1em] uppercase flex items-center gap-3 active:scale-[0.98] outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 focus-visible:ring-offset-2 w-fit border border-brand-secondary/20 bg-transparent hover:border-transparent cursor-pointer"
+              className="hover:bg-brand-secondary hover:text-white transition-all rounded-none px-6 py-3.5 text-brand-secondary font-bold tracking-[0.1em] uppercase flex items-center gap-3 active:scale-[0.98] outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 focus-visible:ring-offset-2 w-fit border border-brand-secondary bg-transparent hover:border-transparent cursor-pointer"
             >
               Start Your Project
               <ArrowRight className="w-4 h-4" />

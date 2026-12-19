@@ -17,7 +17,7 @@ export default function ContactActionButtons() {
         className="w-full bg-brand-secondary hover:bg-zinc-800 text-white transition-all duration-200 h-14 sm:h-16 px-8 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-3 shadow-md hover:shadow-lg active:scale-[0.99] cursor-pointer rounded-none outline-none focus-visible:ring-2 focus-visible:ring-brand-secondary focus-visible:ring-offset-2"
         aria-label="Call InterioCore Now at +91 9776991699"
       >
-        <Phone className="w-4 h-4 text-brand-accent" aria-hidden="true" />
+        <Phone className="w-4 h-4 text-[#E8621A]" aria-hidden="true" />
         CALL NOW
       </a>
 

@@ -186,7 +186,7 @@ export default function TVUnitDesignPage() {
                   Full hall redesign, custom wall accents, and ceiling layouts.
                 </p>
               </div>
-              <ArrowRight className="w-5 h-5 text-zinc-400 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
+              <ArrowRight className="w-5 h-5 text-zinc-500 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
             </Link>
 
             <Link
@@ -201,7 +201,7 @@ export default function TVUnitDesignPage() {
                   Custom modular kitchens with German hardware & waterproof marine ply.
                 </p>
               </div>
-              <ArrowRight className="w-5 h-5 text-zinc-400 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
+              <ArrowRight className="w-5 h-5 text-zinc-500 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
         </section>

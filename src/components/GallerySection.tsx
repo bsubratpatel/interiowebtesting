@@ -272,7 +272,7 @@ export default function GallerySection({ initialData }: { initialData?: Record<s
                 onClick={() => handleTabClick(category.id)}
                 className={`py-3 text-xs sm:text-sm font-bold tracking-wider uppercase transition-all duration-150 ease border-b-2 cursor-pointer ${
                   isActive
-                    ? "text-[#C4511A] border-[#C4511A]"
+                    ? "text-brand-accent border-brand-accent"
                     : "text-zinc-500 border-transparent hover:text-brand-accent-hover"
                 }`}
               >

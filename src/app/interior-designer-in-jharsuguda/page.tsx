@@ -495,7 +495,7 @@ export default function JharsugudaLandingPage() {
                       href={`https://wa.me/919776991699?text=${encodeURIComponent(item.whatsappMessage)}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-2 w-full h-12 px-4 bg-white border border-zinc-300 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors text-xs font-bold tracking-[0.12em] uppercase cursor-pointer"
+                      className="inline-flex items-center justify-center gap-2 w-full h-12 px-4 bg-white border border-zinc-500 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors text-xs font-bold tracking-[0.12em] uppercase cursor-pointer"
                     >
                       <MessageCircle className="w-4 h-4 text-[#15803D] shrink-0" aria-hidden="true" />
                       <span>Enquire on WhatsApp</span>
@@ -586,7 +586,7 @@ export default function JharsugudaLandingPage() {
                   className="bg-zinc-50 border border-zinc-200/80 p-6 sm:p-8 relative space-y-4 shadow-xs flex flex-col justify-between"
                 >
                   <div className="space-y-4">
-                    <span className="text-3xl sm:text-4xl font-extrabold text-brand-accent/30 block">
+                    <span className="text-3xl sm:text-4xl font-extrabold text-brand-accent block">
                       {step.num}
                     </span>
                     <h3 className="text-lg font-extrabold uppercase tracking-tight text-foreground">
@@ -852,7 +852,7 @@ export default function JharsugudaLandingPage() {
                     <h3 className="text-base sm:text-lg font-bold uppercase tracking-tight pr-4">
                       {faq.question}
                     </h3>
-                    <ChevronDown className="w-5 h-5 text-zinc-400 group-hover:text-brand-accent transition-transform duration-300 group-open:rotate-180 shrink-0" aria-hidden="true" />
+                    <ChevronDown className="w-5 h-5 text-zinc-500 group-hover:text-brand-accent transition-transform duration-300 group-open:rotate-180 shrink-0" aria-hidden="true" />
                   </summary>
                   <div className="px-6 pb-6 sm:px-7 sm:pb-7 text-sm sm:text-base text-zinc-600 font-light leading-relaxed border-t border-zinc-100 pt-4">
                     <p>{faq.answer}</p>

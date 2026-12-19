@@ -196,7 +196,7 @@ export default function ModularKitchenPage() {
                   Floor-to-ceiling closets and walk-in wardrobe solutions.
                 </p>
               </div>
-              <ArrowRight className="w-5 h-5 text-zinc-400 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
+              <ArrowRight className="w-5 h-5 text-zinc-500 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
             </Link>
 
             <Link
@@ -211,7 +211,7 @@ export default function ModularKitchenPage() {
                   Architectural seating layouts, partition walls, and panelling.
                 </p>
               </div>
-              <ArrowRight className="w-5 h-5 text-zinc-400 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
+              <ArrowRight className="w-5 h-5 text-zinc-500 group-hover:text-brand-accent group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
         </section>
@@ -246,7 +246,7 @@ export default function ModularKitchenPage() {
             </a>
             <a
               href="tel:+919776991699"
-              className="bg-transparent border border-zinc-600 hover:border-brand-accent text-white hover:text-brand-accent transition-colors px-8 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer"
+              className="bg-transparent border border-zinc-400 hover:border-[#E8621A] text-white hover:text-[#E8621A] transition-colors px-8 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer"
             >
               <Phone className="w-4 h-4" aria-hidden="true" />
               Call Now

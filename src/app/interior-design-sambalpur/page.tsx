@@ -393,7 +393,7 @@ export default function SambalpurLandingPage() {
                       href={`https://wa.me/919776991699?text=${encodeURIComponent(item.whatsappMessage)}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-2 w-full h-12 px-4 bg-white border border-zinc-300 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors text-xs font-bold tracking-[0.12em] uppercase cursor-pointer"
+                      className="inline-flex items-center justify-center gap-2 w-full h-12 px-4 bg-white border border-zinc-500 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors text-xs font-bold tracking-[0.12em] uppercase cursor-pointer"
                     >
                       <MessageCircle className="w-4 h-4 text-[#15803D] shrink-0" aria-hidden="true" />
                       <span>Enquire on WhatsApp</span>
@@ -546,7 +546,7 @@ export default function SambalpurLandingPage() {
                   key={item.step}
                   className="border border-zinc-200/80 bg-zinc-50/40 p-6 sm:p-7 space-y-4"
                 >
-                  <span className="text-3xl font-extrabold text-brand-accent/80 block leading-none">
+                  <span className="text-3xl font-extrabold text-brand-accent block leading-none">
                     {item.step}
                   </span>
                   <h3 className="text-base sm:text-lg font-bold uppercase tracking-tight text-foreground">
@@ -686,7 +686,7 @@ export default function SambalpurLandingPage() {
                       {faq.question}
                     </h3>
                     <ChevronDown
-                      className="w-5 h-5 text-zinc-400 group-hover:text-brand-accent transition-transform duration-300 group-open:rotate-180 shrink-0"
+                      className="w-5 h-5 text-zinc-500 group-hover:text-brand-accent transition-transform duration-300 group-open:rotate-180 shrink-0"
                       aria-hidden="true"
                     />
                   </summary>

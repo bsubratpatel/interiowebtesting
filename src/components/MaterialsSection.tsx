@@ -179,7 +179,7 @@ export default function MaterialsSection({ initialData }: { initialData?: Record
         >
           <button
             onClick={() => setLightboxImg(null)}
-            className="absolute top-6 right-6 p-2.5 rounded-full bg-white border border-zinc-200 text-zinc-500 hover:text-foreground transition-colors shadow-sm cursor-pointer"
+            className="absolute top-6 right-6 p-2.5 rounded-full bg-white border border-zinc-500 text-zinc-500 hover:text-foreground transition-colors shadow-sm cursor-pointer"
             aria-label="Close Lightbox"
           >
             <X className="h-6 w-6" />
@@ -207,7 +207,7 @@ export default function MaterialsSection({ initialData }: { initialData?: Record
               </Button>
               <Button
                 onClick={() => handleWhatsApp(lightboxImg.title)}
-                className="bg-emerald-600 text-white hover:bg-emerald-700 transition-all rounded-full px-6 h-11 text-xs font-bold tracking-wider uppercase flex items-center gap-2 active:scale-95 duration-200"
+                className="bg-[#15803D] text-white hover:bg-[#166534] transition-all rounded-full px-6 h-11 text-xs font-bold tracking-wider uppercase flex items-center gap-2 active:scale-95 duration-200"
               >
                 <MessageCircle className="h-4 w-4" />
                 WhatsApp
@@ -215,7 +215,7 @@ export default function MaterialsSection({ initialData }: { initialData?: Record
               <Button
                 onClick={() => setLightboxImg(null)}
                 variant="outline"
-                className="border-zinc-200 bg-white text-zinc-500 hover:text-foreground rounded-full px-6 h-11 text-xs font-bold tracking-wider uppercase cursor-pointer"
+                className="border-zinc-500 bg-white text-zinc-500 hover:text-foreground rounded-full px-6 h-11 text-xs font-bold tracking-wider uppercase cursor-pointer"
               >
                 Close
               </Button>

@@ -284,7 +284,7 @@ export default function ContactForm({
             className={`w-full h-14 px-4 bg-white border text-foreground placeholder:text-zinc-500 text-sm sm:text-base transition-colors rounded-none outline-none ${
               errors.fullName
                 ? "border-red-500 focus:border-red-600 focus:ring-1 focus:ring-red-600"
-                : "border-zinc-300 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
+                : "border-zinc-500 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
             }`}
           />
           {errors.fullName && (
@@ -323,7 +323,7 @@ export default function ContactForm({
             className={`w-full h-14 px-4 bg-white border text-foreground placeholder:text-zinc-500 text-sm sm:text-base transition-colors rounded-none outline-none ${
               errors.phone
                 ? "border-red-500 focus:border-red-600 focus:ring-1 focus:ring-red-600"
-                : "border-zinc-300 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
+                : "border-zinc-500 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
             }`}
           />
           {errors.phone && (
@@ -361,7 +361,7 @@ export default function ContactForm({
               className={`w-full h-14 px-4 bg-white border text-sm sm:text-base transition-colors rounded-none appearance-none cursor-pointer pr-10 outline-none ${
                 errors.service
                   ? "border-red-500 focus:border-red-600 focus:ring-1 focus:ring-red-600"
-                  : "border-zinc-300 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
+                  : "border-zinc-500 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
               } ${formData.service ? "text-foreground" : "text-zinc-500"}`}
             >
               <option value="" disabled>
@@ -414,7 +414,7 @@ export default function ContactForm({
             className={`w-full h-14 px-4 bg-white border text-foreground placeholder:text-zinc-500 text-sm sm:text-base transition-colors rounded-none outline-none ${
               errors.city
                 ? "border-red-500 focus:border-red-600 focus:ring-1 focus:ring-red-600"
-                : "border-zinc-300 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
+                : "border-zinc-500 focus:border-brand-accent focus:ring-1 focus:ring-brand-accent"
             }`}
           />
           {errors.city && (
@@ -448,7 +448,7 @@ export default function ContactForm({
             value={formData.message}
             onFocus={handleStartInteraction}
             onChange={handleChange}
-            className="w-full p-4 bg-white border border-zinc-300 text-foreground placeholder:text-zinc-500 text-sm sm:text-base focus:border-brand-accent focus:ring-1 focus:ring-brand-accent outline-none transition-colors rounded-none resize-y min-h-[110px]"
+            className="w-full p-4 bg-white border border-zinc-500 text-foreground placeholder:text-zinc-500 text-sm sm:text-base focus:border-brand-accent focus:ring-1 focus:ring-brand-accent outline-none transition-colors rounded-none resize-y min-h-[110px]"
           />
         </div>
 

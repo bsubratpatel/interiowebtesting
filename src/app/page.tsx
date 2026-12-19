@@ -73,7 +73,7 @@ export default function Home() {
                   href="https://wa.me/919776991699?text=Hi%20Interiocore!%20I'd%20like%20to%20get%20a%20free%20kitchen%20design%20consultation."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-transparent border border-zinc-300 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors rounded-none h-14 sm:h-16 px-6 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer"
+                  className="bg-transparent border border-zinc-500 hover:border-brand-accent text-foreground hover:text-brand-accent transition-colors rounded-none h-14 sm:h-16 px-6 text-xs sm:text-sm font-bold tracking-[0.15em] uppercase flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <MessageCircle className="w-4 h-4 text-[#15803D]" />
                   WhatsApp Us

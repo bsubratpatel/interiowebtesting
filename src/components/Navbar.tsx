@@ -49,7 +49,7 @@ const HamburgerIcon = ({ isOpen }: { isOpen: boolean }) => (
     width="26"
     height="26"
     viewBox="0 0 24 24"
-    className="h-6.5 w-6.5 drop-shadow-md text-zinc-900 group-hover:text-[#E8621A] transition-colors duration-200"
+    className="h-6.5 w-6.5 drop-shadow-md text-zinc-900 group-hover:text-brand-accent transition-colors duration-200"
   >
     <line
       x1="4"
@@ -193,7 +193,7 @@ export default function Navbar() {
                     <>
                       <Link
                         href={item.path}
-                        className="flex items-center gap-1.5 text-xs font-bold tracking-[0.12em] uppercase transition-colors duration-200 ease cursor-pointer select-none outline-none py-3.5 focus-visible:ring-2 focus-visible:ring-brand-accent/50 rounded-sm border-b-2 text-foreground border-transparent hover:text-[#C4511A]"
+                        className="flex items-center gap-1.5 text-xs font-bold tracking-[0.12em] uppercase transition-colors duration-200 ease cursor-pointer select-none outline-none py-3.5 focus-visible:ring-2 focus-visible:ring-brand-accent/50 rounded-sm border-b-2 text-foreground border-transparent hover:text-brand-accent"
                       >
                         {item.name}
                         <ChevronDown className="h-3.5 w-3.5 opacity-60 transition-transform duration-200 group-hover:rotate-180" />
@@ -219,7 +219,7 @@ export default function Navbar() {
                                       setActiveDropdown(null);
                                     }
                                   }}
-                                  className="block px-4 py-2.5 text-xs font-bold tracking-[0.1em] uppercase transition-colors hover:bg-zinc-50 text-foreground hover:text-[#C4511A] outline-none focus-visible:bg-zinc-50"
+                                  className="block px-4 py-2.5 text-xs font-bold tracking-[0.1em] uppercase transition-colors hover:bg-zinc-50 text-foreground hover:text-brand-accent outline-none focus-visible:bg-zinc-50"
                                 >
                                   {sub.name}
                                 </Link>
@@ -232,7 +232,7 @@ export default function Navbar() {
                   ) : (
                     <Link
                       href={item.path}
-                      className="block text-xs font-bold tracking-[0.12em] uppercase transition-colors duration-200 ease py-3.5 outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 rounded-sm border-b-2 text-foreground border-transparent hover:text-[#C4511A]"
+                      className="block text-xs font-bold tracking-[0.12em] uppercase transition-colors duration-200 ease py-3.5 outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 rounded-sm border-b-2 text-foreground border-transparent hover:text-brand-accent"
                     >
                       {item.name}
                     </Link>
@@ -264,7 +264,7 @@ export default function Navbar() {
             </a>
             <button
                onClick={() => setIsOpen(true)}
-               className="p-3 rounded-xl transition-colors cursor-pointer text-zinc-900 hover:text-[#E8621A] outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 focus-visible:ring-offset-2 group"
+               className="p-3 rounded-xl transition-colors cursor-pointer text-zinc-900 hover:text-brand-accent outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 focus-visible:ring-offset-2 group"
                aria-label="Open navigation menu"
              >
                <HamburgerIcon isOpen={isOpen} />
@@ -293,7 +293,7 @@ export default function Navbar() {
 
                  <button
                    onClick={closeMobileMenu}
-                   className="p-3 rounded-xl text-zinc-900 hover:text-[#E8621A] transition-colors cursor-pointer group"
+                   className="p-3 rounded-xl text-zinc-900 hover:text-brand-accent transition-colors cursor-pointer group"
                    aria-label="Close navigation menu"
                  >
                    <HamburgerIcon isOpen={isOpen} />
@@ -314,7 +314,7 @@ export default function Navbar() {
                             <Link
                               href={item.path}
                               onClick={closeMobileMenu}
-                              className="text-lg font-bold tracking-wide uppercase text-zinc-900 hover:text-[#C4511A] transition-colors"
+                              className="text-lg font-bold tracking-wide uppercase text-zinc-900 hover:text-brand-accent transition-colors"
                             >
                               {item.name}
                             </Link>
@@ -339,7 +339,7 @@ export default function Navbar() {
                                     key={sub.name}
                                     href={sub.path}
                                     onClick={closeMobileMenu}
-                                    className="block text-base font-semibold tracking-wide py-1.5 text-foreground hover:text-[#C4511A] transition-colors"
+                                    className="block text-base font-semibold tracking-wide py-1.5 text-foreground hover:text-brand-accent transition-colors"
                                   >
                                     {sub.name}
                                   </Link>
@@ -352,7 +352,7 @@ export default function Navbar() {
                         <Link
                           href={item.path}
                           onClick={closeMobileMenu}
-                          className="py-2.5 text-lg font-bold tracking-wide uppercase text-zinc-900 border-b border-zinc-200 hover:text-[#C4511A] transition-colors"
+                          className="py-2.5 text-lg font-bold tracking-wide uppercase text-zinc-900 border-b border-zinc-200 hover:text-brand-accent transition-colors"
                         >
                           {item.name}
                         </Link>

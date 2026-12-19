@@ -18,7 +18,7 @@ export default function Error({
     <div className="flex-1 flex flex-col items-center justify-center bg-background px-6 py-24 text-center">
       <div className="max-w-md w-full space-y-6">
         {/* Error Title */}
-        <h1 className="text-8xl font-black text-brand-secondary/15 tracking-widest uppercase">
+        <h1 className="text-8xl font-black text-brand-secondary/60 tracking-widest uppercase">
           ERROR
         </h1>
         

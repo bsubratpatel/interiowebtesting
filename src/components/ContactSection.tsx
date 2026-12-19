@@ -40,7 +40,7 @@ export default function ContactSection() {
               <div className="space-y-4 flex flex-col">
                 <a
                   href="tel:+919776991699"
-                  className="w-full sm:w-auto rounded-none border border-zinc-300 bg-white text-zinc-900 hover:bg-brand-secondary hover:text-white transition-all active:scale-[0.98] px-10 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-between sm:justify-start gap-8 outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 focus-visible:ring-offset-2"
+                  className="w-full sm:w-auto rounded-none border border-zinc-500 bg-white text-zinc-900 hover:bg-brand-secondary hover:text-white hover:border-brand-secondary transition-all active:scale-[0.98] px-10 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-between sm:justify-start gap-8 outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50 focus-visible:ring-offset-2"
                 >
                   <span className="flex items-center gap-3"><Phone className="w-4 h-4" /> Call For Free Design</span>
                   <ArrowRight className="w-4 h-4" />
@@ -49,7 +49,7 @@ export default function ContactSection() {
                   href="https://wa.me/919776991699?text=Hi%2C%20I%27d%20like%20a%20free%20design%20consultation%20for%20my%20home."
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full sm:w-auto rounded-none border border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-600 hover:text-white hover:border-emerald-600 transition-all active:scale-[0.98] px-10 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-between sm:justify-start gap-8 outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2"
+                  className="w-full sm:w-auto rounded-none border border-[#15803D] bg-emerald-50 text-emerald-700 hover:bg-[#15803D] hover:text-white hover:border-[#15803D] transition-all active:scale-[0.98] px-10 h-14 text-xs font-bold tracking-[0.15em] uppercase flex items-center justify-between sm:justify-start gap-8 outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2"
                 >
                   <span className="flex items-center gap-3"><MessageCircle className="w-4 h-4" /> WhatsApp Chat</span>
                   <ArrowRight className="w-4 h-4" />
@@ -65,7 +65,7 @@ export default function ContactSection() {
             rel="noopener noreferrer"
             className="relative h-[50dvh] sm:h-[70dvh] w-full bg-zinc-100 flex flex-col items-center justify-center p-8 group cursor-pointer text-current hover:no-underline"
           >
-            <Compass className="w-16 h-16 text-zinc-300 group-hover:text-brand-accent transition-colors duration-500 mb-8" />
+            <Compass className="w-16 h-16 text-zinc-500 group-hover:text-brand-accent transition-colors duration-500 mb-8" />
             <h3 className="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight text-foreground text-center group-hover:scale-105 transition-transform duration-500">
               Follow Our<br/> Journey
             </h3>
