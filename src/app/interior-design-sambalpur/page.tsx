@@ -14,9 +14,9 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Interior Design & Modular Kitchen in Sambalpur | InterioCore",
+  title: "Interior Design Services in Sambalpur | InterioCore",
   description:
-    "Looking for interior design and modular kitchen services in Sambalpur? Explore customised kitchens, wardrobes and complete home interiors by InterioCore.",
+    "Looking for interior design services in Sambalpur? Explore customised modular kitchens, wardrobes and complete home interiors by InterioCore. Contact InterioCore today.",
   metadataBase: new URL("https://interiocore.com"),
   alternates: {
     canonical: "https://interiocore.com/interior-design-sambalpur",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
     "Complete home interiors in Sambalpur",
   ],
   openGraph: {
-    title: "Interior Design & Modular Kitchen in Sambalpur | InterioCore",
+    title: "Interior Design Services in Sambalpur | InterioCore",
     description:
-      "Looking for interior design and modular kitchen services in Sambalpur? Explore customised kitchens, wardrobes and complete home interiors by InterioCore.",
+      "Looking for interior design services in Sambalpur? Explore customised modular kitchens, wardrobes and complete home interiors by InterioCore. Contact InterioCore today.",
     url: "https://interiocore.com/interior-design-sambalpur",
     siteName: "InterioCore",
     locale: "en_IN",
@@ -47,9 +47,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Interior Design & Modular Kitchen in Sambalpur | InterioCore",
+    title: "Interior Design Services in Sambalpur | InterioCore",
     description:
-      "Looking for interior design and modular kitchen services in Sambalpur? Explore customised kitchens, wardrobes and complete home interiors by InterioCore.",
+      "Looking for interior design services in Sambalpur? Explore customised modular kitchens, wardrobes and complete home interiors by InterioCore. Contact InterioCore today.",
     images: ["/images/living%20room/living_room%20(1).webp"],
   },
   robots: {

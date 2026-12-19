@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Phone, MessageCircle, ArrowRight } from "lucide-react";
@@ -11,6 +12,40 @@ import CTASection from "@/components/CTASection";
 import ProcessSection from "@/components/ProcessSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import { LazyGallery, LazyMaterials } from "@/components/LazyClientComponents";
+
+export const metadata: Metadata = {
+  title: "InterioCore | Modular Kitchens & Home Interior Design in Odisha",
+  description:
+    "InterioCore offers customised modular kitchens, wardrobes and complete home interiors. Serving Jharsuguda and Sambalpur, Odisha. Contact us today.",
+  alternates: {
+    canonical: "https://interiocore.com",
+  },
+  keywords: [],
+  openGraph: {
+    title: "InterioCore | Modular Kitchens & Home Interior Design in Odisha",
+    description:
+      "InterioCore offers customised modular kitchens, wardrobes and complete home interiors. Serving Jharsuguda and Sambalpur, Odisha. Contact us today.",
+    url: "https://interiocore.com",
+    siteName: "InterioCore",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "/images/living%20room/living_room%20(1).webp",
+        width: 1200,
+        height: 630,
+        alt: "InterioCore - Modular Kitchens & Home Interior Design in Odisha",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "InterioCore | Modular Kitchens & Home Interior Design in Odisha",
+    description:
+      "InterioCore offers customised modular kitchens, wardrobes and complete home interiors. Serving Jharsuguda and Sambalpur, Odisha. Contact us today.",
+    images: ["/images/living%20room/living_room%20(1).webp"],
+  },
+};
 
 export default function Home() {
   // Pre-load data on the server side

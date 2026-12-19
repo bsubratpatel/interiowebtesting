@@ -16,12 +16,12 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
-  title: "Interior Designer in Jharsuguda | Interiocore",
+  title: "Interior Design Services in Jharsuguda | InterioCore",
   description:
-    "Looking for interior designers in Jharsuguda? Explore home interior, modular kitchen, bedroom and living room design services by Interiocore. Enquire today.",
+    "Looking for interior design services in Jharsuguda? Explore customised modular kitchens, wardrobes and complete home interiors by InterioCore. Call today.",
   metadataBase: new URL("https://interiocore.com"),
   alternates: {
-    canonical: "https://interiocore.com/interior-designers-in-jharsuguda/",
+    canonical: "https://interiocore.com/interior-designer-in-jharsuguda",
   },
   keywords: [
     "Interior designer in Jharsuguda",
@@ -33,10 +33,10 @@ export const metadata: Metadata = {
     "Bedroom interior design in Jharsuguda",
   ],
   openGraph: {
-    title: "Interior Designer in Jharsuguda | Interiocore",
+    title: "Interior Design Services in Jharsuguda | InterioCore",
     description:
-      "Looking for interior designers in Jharsuguda? Explore home interior, modular kitchen, bedroom and living room design services by Interiocore. Enquire today.",
-    url: "https://interiocore.com/interior-designers-in-jharsuguda/",
+      "Looking for interior design services in Jharsuguda? Explore customised modular kitchens, wardrobes and complete home interiors by InterioCore. Call today.",
+    url: "https://interiocore.com/interior-designer-in-jharsuguda",
     siteName: "Interiocore",
     locale: "en_US",
     type: "website",
@@ -51,9 +51,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Interior Designer in Jharsuguda | Interiocore",
+    title: "Interior Design Services in Jharsuguda | InterioCore",
     description:
-      "Looking for interior designers in Jharsuguda? Explore home interior, modular kitchen, bedroom and living room design services by Interiocore. Enquire today.",
+      "Looking for interior design services in Jharsuguda? Explore customised modular kitchens, wardrobes and complete home interiors by InterioCore. Call today.",
     images: ["/images/living%20room/living_room%20(1).webp"],
   },
   robots: {
