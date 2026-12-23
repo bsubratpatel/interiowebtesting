@@ -202,6 +202,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
+        <meta name="p:domain_verify" content="0c5de7d86b0792241bdb810a73f9bf83" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
