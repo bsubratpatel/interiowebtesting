@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/interior-designer-in-jharsuguda",
     "/interior-design-sambalpur",
+    "/interior-design-rourkela",
     "/modular-kitchen-design-jharsuguda",
     "/wardrobe-design-jharsuguda",
     "/tv-unit-design-jharsuguda",
@@ -26,6 +27,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
     changeFrequency: route === "" ? "weekly" : "monthly",
-    priority: route === "" ? 1.0 : route.includes("jharsuguda") || route.includes("sambalpur") ? 0.9 : 0.7,
+    priority: route === "" ? 1.0 : route.includes("jharsuguda") || route.includes("sambalpur") || route.includes("rourkela") ? 0.9 : 0.7,
   }));
 }

@@ -33,6 +33,7 @@ const navItems = [
     submenu: [
       { name: "Jharsuguda", path: "/interior-designer-in-jharsuguda/" },
       { name: "Sambalpur", path: "/interior-design-sambalpur" },
+      { name: "Rourkela", path: "/interior-design-rourkela" },
     ],
   },
   {
